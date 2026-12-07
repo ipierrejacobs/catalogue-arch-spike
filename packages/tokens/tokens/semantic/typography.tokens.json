@@ -1,0 +1,20 @@
+{
+	"sem": {
+		"text": {
+			"size": {
+				"$type": "dimension",
+				"sm": { "$value": "{prim.text.xs}" },
+				"md": { "$value": "{prim.text.sm}" },
+				"lg": { "$value": "{prim.text.base}" }
+			}
+		},
+		"font": {
+			"weight": {
+				"strong": {
+					"$type": "fontWeight",
+					"$value": "{prim.font.weight.medium}"
+				}
+			}
+		}
+	}
+}

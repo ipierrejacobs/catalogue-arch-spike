@@ -1,0 +1,23 @@
+{
+	"sem": {
+		"$type": "dimension",
+		"control": {
+			"height": {
+				"sm": { "$value": "{prim.size.control.sm}" },
+				"md": { "$value": "{prim.size.control.md}" },
+				"lg": { "$value": "{prim.size.control.lg}" }
+			}
+		},
+		"space": {
+			"inset": {
+				"sm": { "$value": "{prim.space.2-5}" },
+				"md": { "$value": "{prim.space.3}" },
+				"lg": { "$value": "{prim.space.4}" }
+			}
+		},
+		"radius": {
+			"control": { "$value": "{prim.radius.md}" },
+			"surface": { "$value": "{prim.radius.lg}" }
+		}
+	}
+}

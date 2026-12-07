@@ -1,0 +1,47 @@
+{
+	"prim": {
+		"color": {
+			"$type": "color",
+			"slate": {
+				"0": { "$value": "#ffffff" },
+				"50": { "$value": "#f8fafc" },
+				"100": { "$value": "#f1f5f9" },
+				"200": { "$value": "#e2e8f0" },
+				"300": { "$value": "#cbd5e1" },
+				"400": { "$value": "#94a3b8" },
+				"500": { "$value": "#64748b" },
+				"600": { "$value": "#475569" },
+				"700": { "$value": "#334155" },
+				"800": { "$value": "#1e293b" },
+				"900": { "$value": "#0f172a" },
+				"950": { "$value": "#020617" }
+			},
+			"blue": {
+				"50": { "$value": "#eff6ff" },
+				"100": { "$value": "#dbeafe" },
+				"500": { "$value": "#3b82f6" },
+				"600": { "$value": "#2563eb" },
+				"700": { "$value": "#1d4ed8" },
+				"800": { "$value": "#1e40af" }
+			},
+			"emerald": {
+				"50": { "$value": "#ecfdf5" },
+				"600": { "$value": "#059669" }
+			},
+			"amber": {
+				"50": { "$value": "#fffbeb" },
+				"600": { "$value": "#d97706" }
+			},
+			"red": {
+				"50": { "$value": "#fef2f2" },
+				"100": { "$value": "#fee2e2" },
+				"600": { "$value": "#dc2626" },
+				"700": { "$value": "#b91c1c" }
+			},
+			"transparent": {
+				"$value": "transparent",
+				"$description": "Added in Stage 0 so sem.color.bg.transparent aliases a primitive rather than using a raw keyword in component tier."
+			}
+		}
+	}
+}
