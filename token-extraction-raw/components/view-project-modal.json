@@ -1,0 +1,40 @@
+{
+  "modal": {
+    "foreground-muted": {
+      "$type": "color",
+      "$value": "{color.muted-foreground}",
+      "$description": "Muted text colour inside modal body (Bootstrap text-muted)",
+      "$extensions": {
+        "css-var": "--color-modal-foreground-muted",
+        "usage-count": 32
+      }
+    },
+    "spacing-inline": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-1}",
+      "$description": "Inline element spacing within modal content (Bootstrap mr-1)",
+      "$extensions": {
+        "css-var": "--spacing-modal-spacing-inline",
+        "usage-count": 99
+      }
+    },
+    "spacing-top": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-12}",
+      "$description": "Top section spacing for modal hero/header areas (Bootstrap mt-5)",
+      "$extensions": {
+        "css-var": "--spacing-modal-spacing-top",
+        "usage-count": 71
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Modal container border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--modal-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

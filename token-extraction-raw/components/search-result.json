@@ -1,0 +1,76 @@
+{
+  "search-result": {
+    "foreground": {
+      "$type": "color",
+      "$value": "{color.foreground}",
+      "$description": "Primary text colour on search result card (Bootstrap text-dark)",
+      "$extensions": {
+        "css-var": "--color-search-result-foreground",
+        "usage-count": 10
+      }
+    },
+    "foreground-muted": {
+      "$type": "color",
+      "$value": "{color.muted-foreground}",
+      "$description": "Secondary/metadata text colour on card (Bootstrap text-muted)",
+      "$extensions": {
+        "css-var": "--color-search-result-foreground-muted",
+        "usage-count": 32
+      }
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{elevation.elevation-2}",
+      "$description": "Card elevation shadow (Bootstrap shadow class)",
+      "$extensions": {
+        "css-var": "--search-result-shadow",
+        "usage-count": 5
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Card border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--search-result-radius",
+        "usage-count": 16
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Card internal padding \u2014 primary spacing unit (Bootstrap mt-3/mb-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-padding",
+        "usage-count": 156
+      }
+    },
+    "spacing-tight": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-sm}",
+      "$description": "Tight internal spacing between card elements (Bootstrap mt-2/mb-2)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-spacing-tight",
+        "usage-count": 150
+      }
+    },
+    "spacing-section": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-lg}",
+      "$description": "Inter-section spacing within result card (Bootstrap mb-4)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-spacing-section",
+        "usage-count": 112
+      }
+    },
+    "spacing-inline": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-1}",
+      "$description": "Inline gap between adjacent elements (Bootstrap mr-1)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-spacing-inline",
+        "usage-count": 99
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "spacing": {
+    "spacing-0": {
+      "$type": "dimension",
+      "$value": "0",
+      "$description": "Zero spacing \u2014 no margin or padding",
+      "$extensions": {
+        "usage-count": 75,
+        "bootstrap-default": false,
+        "css-var": "--spacing-0"
+      }
+    },
+    "spacing-1": {
+      "$type": "dimension",
+      "$value": "0.25rem",
+      "$description": "Spacing step 1 \u2014 4px (0.25rem), extra-small gap",
+      "$extensions": {
+        "usage-count": 99,
+        "bootstrap-default": false,
+        "css-var": "--spacing-1"
+      }
+    },
+    "spacing-2": {
+      "$type": "dimension",
+      "$value": "0.5rem",
+      "$description": "Spacing step 2 \u2014 8px (0.5rem), small gap",
+      "$extensions": {
+        "usage-count": 150,
+        "bootstrap-default": false,
+        "css-var": "--spacing-2"
+      }
+    },
+    "spacing-3": {
+      "$type": "dimension",
+      "$value": "0.75rem",
+      "$description": "Spacing step 3 \u2014 12px (0.75rem)",
+      "$extensions": {
+        "usage-count": 1,
+        "bootstrap-default": false,
+        "css-var": "--spacing-3"
+      }
+    },
+    "spacing-4": {
+      "$type": "dimension",
+      "$value": "1rem",
+      "$description": "Spacing step 4 \u2014 16px (1rem), base gap",
+      "$extensions": {
+        "usage-count": 156,
+        "bootstrap-default": false,
+        "css-var": "--spacing-4"
+      }
+    },
+    "spacing-6": {
+      "$type": "dimension",
+      "$value": "1.5rem",
+      "$description": "Spacing step 6 \u2014 24px (1.5rem), medium gap",
+      "$extensions": {
+        "usage-count": 112,
+        "bootstrap-default": false,
+        "css-var": "--spacing-6"
+      }
+    },
+    "spacing-8": {
+      "$type": "dimension",
+      "$value": "2rem",
+      "$description": "Spacing step 8 \u2014 32px (2rem)",
+      "$extensions": {
+        "usage-count": 1,
+        "bootstrap-default": false,
+        "css-var": "--spacing-8"
+      }
+    },
+    "spacing-12": {
+      "$type": "dimension",
+      "$value": "3rem",
+      "$description": "Spacing step 12 \u2014 48px (3rem), large gap",
+      "$extensions": {
+        "usage-count": 71,
+        "bootstrap-default": false,
+        "css-var": "--spacing-12"
+      }
+    },
+    "spacing-16": {
+      "$type": "dimension",
+      "$value": "4rem",
+      "$description": "Spacing step 16 \u2014 64px (4rem), extra-large gap",
+      "$extensions": {
+        "usage-count": 1,
+        "bootstrap-default": false,
+        "css-var": "--spacing-16"
+      }
+    }
+  }
+}

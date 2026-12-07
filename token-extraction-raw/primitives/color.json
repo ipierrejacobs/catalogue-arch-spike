@@ -1,0 +1,874 @@
+{
+  "color": {
+    "gray-900": {
+      "$type": "color",
+      "$value": "#000000",
+      "$description": "Bootstrap-default gray at scale step 900 (L=0.0%)",
+      "$extensions": {
+        "usage-count": 20,
+        "bootstrap-default": true,
+        "css-var": "--color-gray-900"
+      }
+    },
+    "gray-800": {
+      "$type": "color",
+      "$value": "#202020",
+      "$description": "gray at scale step 800 (L=12.5%)",
+      "$extensions": {
+        "usage-count": 88,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-800"
+      }
+    },
+    "gray-700": {
+      "$type": "color",
+      "$value": "#4f4f4f",
+      "$description": "gray at scale step 700 (L=31.0%)",
+      "$extensions": {
+        "usage-count": 46,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-700"
+      }
+    },
+    "gray-600": {
+      "$type": "color",
+      "$value": "#545b62",
+      "$description": "gray at scale step 600 (L=35.7%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-600"
+      }
+    },
+    "gray-500": {
+      "$type": "color",
+      "$value": "#6c757d",
+      "$description": "Bootstrap-default gray at scale step 500 (L=45.7%)",
+      "$extensions": {
+        "usage-count": 39,
+        "bootstrap-default": true,
+        "css-var": "--color-gray-500"
+      }
+    },
+    "gray-400": {
+      "$type": "color",
+      "$value": "#949494",
+      "$description": "gray at scale step 400 (L=58.0%)",
+      "$extensions": {
+        "usage-count": 43,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-400"
+      }
+    },
+    "gray-300": {
+      "$type": "color",
+      "$value": "#adb5bd",
+      "$description": "Bootstrap-default gray at scale step 300 (L=71.0%)",
+      "$extensions": {
+        "usage-count": 6,
+        "bootstrap-default": true,
+        "css-var": "--color-gray-300"
+      }
+    },
+    "gray-200": {
+      "$type": "color",
+      "$value": "#cccccc",
+      "$description": "gray at scale step 200 (L=80.0%)",
+      "$extensions": {
+        "usage-count": 148,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-200"
+      }
+    },
+    "gray-100": {
+      "$type": "color",
+      "$value": "#e8e8e8",
+      "$description": "gray at scale step 100 (L=91.0%)",
+      "$extensions": {
+        "usage-count": 54,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-100"
+      }
+    },
+    "gray-50": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Bootstrap-default gray at scale step 50 (L=100.0%)",
+      "$extensions": {
+        "usage-count": 328,
+        "bootstrap-default": true,
+        "css-var": "--color-gray-50"
+      }
+    },
+    "blue-700": {
+      "$type": "color",
+      "$value": "#004085",
+      "$description": "blue at scale step 700 (L=26.1%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-700"
+      }
+    },
+    "blue-600": {
+      "$type": "color",
+      "$value": "#2563EB",
+      "$description": "blue at scale step 600 (L=54.6%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-600"
+      }
+    },
+    "blue-500": {
+      "$type": "color",
+      "$value": "#3B82F6",
+      "$description": "blue at scale step 500 (L=62.3%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-500"
+      }
+    },
+    "blue-800": {
+      "$type": "color",
+      "$value": "#02123d",
+      "$description": "blue at scale step 800 (L=12.4%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-800"
+      }
+    },
+    "blue-400": {
+      "$type": "color",
+      "$value": "#366bf1",
+      "$description": "blue at scale step 400 (L=57.8%)",
+      "$extensions": {
+        "usage-count": 97,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-400"
+      }
+    },
+    "blue-300": {
+      "$type": "color",
+      "$value": "#638efe",
+      "$description": "blue at scale step 300 (L=69.2%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-300"
+      }
+    },
+    "blue-200": {
+      "$type": "color",
+      "$value": "#b2d7ff",
+      "$description": "blue at scale step 200 (L=84.9%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-200"
+      }
+    },
+    "blue-100": {
+      "$type": "color",
+      "$value": "#DBEAFE",
+      "$description": "Bootstrap-default blue at scale step 100 (L=88.6%)",
+      "$extensions": {
+        "usage-count": 28,
+        "bootstrap-default": true,
+        "css-var": "--color-blue-100"
+      }
+    },
+    "blue-50": {
+      "$type": "color",
+      "$value": "#EFF6FF",
+      "$description": "Bootstrap-default blue at scale step 50 (L=97.6%)",
+      "$extensions": {
+        "usage-count": 18,
+        "bootstrap-default": true,
+        "css-var": "--color-blue-50"
+      }
+    },
+    "teal-700": {
+      "$type": "color",
+      "$value": "#00786F",
+      "$description": "teal at scale step 700 (L=51.1%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-700"
+      }
+    },
+    "teal-500": {
+      "$type": "color",
+      "$value": "#14B8A6",
+      "$description": "teal at scale step 500 (L=70.4%)",
+      "$extensions": {
+        "usage-count": 7,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-500"
+      }
+    },
+    "teal-800": {
+      "$type": "color",
+      "$value": "#0c5460",
+      "$description": "teal at scale step 800 (L=21.2%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-800"
+      }
+    },
+    "teal-600": {
+      "$type": "color",
+      "$value": "#17a2b8",
+      "$description": "Bootstrap-default teal at scale step 600 (L=40.6%)",
+      "$extensions": {
+        "usage-count": 17,
+        "bootstrap-default": true,
+        "css-var": "--color-teal-600"
+      }
+    },
+    "teal-200": {
+      "$type": "color",
+      "$value": "#abdde5",
+      "$description": "teal at scale step 200 (L=78.4%)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-200"
+      }
+    },
+    "green-800": {
+      "$type": "color",
+      "$value": "#155724",
+      "$description": "green at scale step 800 (L=21.2%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-green-800"
+      }
+    },
+    "green-700": {
+      "$type": "color",
+      "$value": "#497615",
+      "$description": "green at scale step 700 (L=27.3%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-green-700"
+      }
+    },
+    "green-600": {
+      "$type": "color",
+      "$value": "#28a745",
+      "$description": "Bootstrap-default green at scale step 600 (L=40.6%)",
+      "$extensions": {
+        "usage-count": 31,
+        "bootstrap-default": true,
+        "css-var": "--color-green-600"
+      }
+    },
+    "green-500": {
+      "$type": "color",
+      "$value": "#8bc34a",
+      "$description": "green at scale step 500 (L=52.7%)",
+      "$extensions": {
+        "usage-count": 80,
+        "bootstrap-default": false,
+        "css-var": "--color-green-500"
+      }
+    },
+    "green-200": {
+      "$type": "color",
+      "$value": "#b1dfbb",
+      "$description": "green at scale step 200 (L=78.4%)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-green-200"
+      }
+    },
+    "green-50": {
+      "$type": "color",
+      "$value": "#f3f9ed",
+      "$description": "green at scale step 50 (L=95.3%)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-green-50"
+      }
+    },
+    "red-700": {
+      "$type": "color",
+      "$value": "#721c24",
+      "$description": "red at scale step 700 (L=27.8%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-red-700"
+      }
+    },
+    "red-600": {
+      "$type": "color",
+      "$value": "#ce0022",
+      "$description": "red at scale step 600 (L=40.4%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-red-600"
+      }
+    },
+    "red-500": {
+      "$type": "color",
+      "$value": "#dc3545",
+      "$description": "Bootstrap-default red at scale step 500 (L=53.5%)",
+      "$extensions": {
+        "usage-count": 30,
+        "bootstrap-default": true,
+        "css-var": "--color-red-500"
+      }
+    },
+    "red-400": {
+      "$type": "color",
+      "$value": "#F87171",
+      "$description": "Bootstrap-default red at scale step 400 (L=70.4%)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": true,
+        "css-var": "--color-red-400"
+      }
+    },
+    "red-200": {
+      "$type": "color",
+      "$value": "#f1b1b7",
+      "$description": "red at scale step 200 (L=82.0%)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-red-200"
+      }
+    },
+    "red-100": {
+      "$type": "color",
+      "$value": "#fae6e9",
+      "$description": "red at scale step 100 (L=94.1%)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-red-100"
+      }
+    },
+    "purple-600": {
+      "$type": "color",
+      "$value": "#7b1fa2",
+      "$description": "purple at scale step 600 (L=37.8%)",
+      "$extensions": {
+        "usage-count": 45,
+        "bootstrap-default": false,
+        "css-var": "--color-purple-600"
+      }
+    },
+    "purple-500": {
+      "$type": "color",
+      "$value": "#b538b2",
+      "$description": "purple at scale step 500 (L=46.5%)",
+      "$extensions": {
+        "usage-count": 7,
+        "bootstrap-default": false,
+        "css-var": "--color-purple-500"
+      }
+    },
+    "orange-700": {
+      "$type": "color",
+      "$value": "#856404",
+      "$description": "orange at scale step 700 (L=26.9%)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-700"
+      }
+    },
+    "orange-600": {
+      "$type": "color",
+      "$value": "#dd6e00",
+      "$description": "orange at scale step 600 (L=43.3%)",
+      "$extensions": {
+        "usage-count": 90,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-600"
+      }
+    },
+    "orange-400": {
+      "$type": "color",
+      "$value": "#ffa723",
+      "$description": "orange at scale step 400 (L=56.9%)",
+      "$extensions": {
+        "usage-count": 101,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-400"
+      }
+    },
+    "orange-500": {
+      "$type": "color",
+      "$value": "#ffc107",
+      "$description": "Bootstrap-default orange at scale step 500 (L=51.4%)",
+      "$extensions": {
+        "usage-count": 17,
+        "bootstrap-default": true,
+        "css-var": "--color-orange-500"
+      }
+    },
+    "orange-200": {
+      "$type": "color",
+      "$value": "#ffe7a0",
+      "$description": "orange at scale step 200 (L=81.4%)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-200"
+      }
+    },
+    "orange-50": {
+      "$type": "color",
+      "$value": "#fff6e9",
+      "$description": "orange at scale step 50 (L=95.7%)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-50"
+      }
+    },
+    "blue-500-alpha-25": {
+      "$type": "color",
+      "$value": "rgba(0,123,255,0.25)",
+      "$description": "Semi-transparent blue (\u03b1=0.25)",
+      "$extensions": {
+        "usage-count": 10,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-500-alpha-25"
+      }
+    },
+    "blue-400-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(38,143,255,0.5)",
+      "$description": "Semi-transparent blue (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-400-alpha-50"
+      }
+    },
+    "gray-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(108,117,125,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-500-alpha-50"
+      }
+    },
+    "teal-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(58,176,195,0.5)",
+      "$description": "Semi-transparent teal (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-500-alpha-50"
+      }
+    },
+    "gray-600-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(82,88,93,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-600-alpha-50"
+      }
+    },
+    "blue-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(0,123,255,0.5)",
+      "$description": "Semi-transparent blue (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 7,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-500-alpha-50"
+      }
+    },
+    "teal-600-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(23,162,184,0.5)",
+      "$description": "Semi-transparent teal (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-teal-600-alpha-50"
+      }
+    },
+    "blue-50-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(248,249,250,0.5)",
+      "$description": "Semi-transparent blue (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-blue-50-alpha-50"
+      }
+    },
+    "gray-700-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(52,58,64,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-700-alpha-50"
+      }
+    },
+    "gray-200-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(216,217,219,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-200-alpha-50"
+      }
+    },
+    "gray-800-alpha-6": {
+      "$type": "color",
+      "$value": "rgba(32,32,32,0.06)",
+      "$description": "Semi-transparent gray (\u03b1=0.06)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-800-alpha-6"
+      }
+    },
+    "gray-800-alpha-14": {
+      "$type": "color",
+      "$value": "rgba(32,32,32,0.14)",
+      "$description": "Semi-transparent gray (\u03b1=0.14)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-800-alpha-14"
+      }
+    },
+    "gray-800-alpha-75": {
+      "$type": "color",
+      "$value": "rgba(32,32,32,0.75)",
+      "$description": "Semi-transparent gray (\u03b1=0.75)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-800-alpha-75"
+      }
+    },
+    "gray-800-alpha-25": {
+      "$type": "color",
+      "$value": "rgba(32,32,32,0.25)",
+      "$description": "Semi-transparent gray (\u03b1=0.25)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-800-alpha-25"
+      }
+    },
+    "gray-200-alpha-40": {
+      "$type": "color",
+      "$value": "rgba(204,204,204,0.4)",
+      "$description": "Semi-transparent gray (\u03b1=0.4)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-200-alpha-40"
+      }
+    },
+    "gray-900-alpha-0": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0)",
+      "$description": "Semi-transparent gray (\u03b1=0.0)",
+      "$extensions": {
+        "usage-count": 86,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-0"
+      }
+    },
+    "gray-900-alpha-10": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.1)",
+      "$description": "Semi-transparent gray (\u03b1=0.1)",
+      "$extensions": {
+        "usage-count": 10,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-10"
+      }
+    },
+    "gray-900-alpha-5": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.05)",
+      "$description": "Semi-transparent gray (\u03b1=0.05)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-5"
+      }
+    },
+    "gray-900-alpha-8": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.075)",
+      "$description": "Semi-transparent gray (\u03b1=0.075)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-8"
+      }
+    },
+    "gray-900-alpha-15": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.15)",
+      "$description": "Semi-transparent gray (\u03b1=0.15)",
+      "$extensions": {
+        "usage-count": 7,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-15"
+      }
+    },
+    "gray-900-alpha-90": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.9)",
+      "$description": "Semi-transparent gray (\u03b1=0.9)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-90"
+      }
+    },
+    "gray-900-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 9,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-50"
+      }
+    },
+    "gray-900-alpha-12": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.12)",
+      "$description": "Semi-transparent gray (\u03b1=0.12)",
+      "$extensions": {
+        "usage-count": 6,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-12"
+      }
+    },
+    "gray-900-alpha-3": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.03)",
+      "$description": "Semi-transparent gray (\u03b1=0.03)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-3"
+      }
+    },
+    "gray-900-alpha-20": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.2)",
+      "$description": "Semi-transparent gray (\u03b1=0.2)",
+      "$extensions": {
+        "usage-count": 8,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-20"
+      }
+    },
+    "gray-900-alpha-25": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.25)",
+      "$description": "Semi-transparent gray (\u03b1=0.25)",
+      "$extensions": {
+        "usage-count": 15,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-25"
+      }
+    },
+    "gray-900-alpha-40": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.4)",
+      "$description": "Semi-transparent gray (\u03b1=0.4)",
+      "$extensions": {
+        "usage-count": 9,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-40"
+      }
+    },
+    "gray-900-alpha-80": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.8)",
+      "$description": "Semi-transparent gray (\u03b1=0.8)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-80"
+      }
+    },
+    "gray-900-alpha-19": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.19)",
+      "$description": "Semi-transparent gray (\u03b1=0.19)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-19"
+      }
+    },
+    "gray-900-alpha-16": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.16)",
+      "$description": "Semi-transparent gray (\u03b1=0.16)",
+      "$extensions": {
+        "usage-count": 8,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-16"
+      }
+    },
+    "gray-900-alpha-23": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.23)",
+      "$description": "Semi-transparent gray (\u03b1=0.23)",
+      "$extensions": {
+        "usage-count": 8,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-23"
+      }
+    },
+    "gray-900-alpha-22": {
+      "$type": "color",
+      "$value": "rgba(0,0,0,0.22)",
+      "$description": "Semi-transparent gray (\u03b1=0.22)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-900-alpha-22"
+      }
+    },
+    "green-600-alpha-25": {
+      "$type": "color",
+      "$value": "rgba(40,167,69,0.25)",
+      "$description": "Semi-transparent green (\u03b1=0.25)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-green-600-alpha-25"
+      }
+    },
+    "green-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(72,180,97,0.5)",
+      "$description": "Semi-transparent green (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-green-500-alpha-50"
+      }
+    },
+    "green-600-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(40,167,69,0.5)",
+      "$description": "Semi-transparent green (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-green-600-alpha-50"
+      }
+    },
+    "red-500-alpha-25": {
+      "$type": "color",
+      "$value": "rgba(220,53,69,0.25)",
+      "$description": "Semi-transparent red (\u03b1=0.25)",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--color-red-500-alpha-25"
+      }
+    },
+    "red-400-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(225,83,97,0.5)",
+      "$description": "Semi-transparent red (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-red-400-alpha-50"
+      }
+    },
+    "red-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(220,53,69,0.5)",
+      "$description": "Semi-transparent red (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-red-500-alpha-50"
+      }
+    },
+    "orange-500-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(255,193,7,0.5)",
+      "$description": "Semi-transparent orange (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-orange-500-alpha-50"
+      }
+    },
+    "gray-50-alpha-50": {
+      "$type": "color",
+      "$value": "rgba(255,255,255,0.5)",
+      "$description": "Semi-transparent gray (\u03b1=0.5)",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-50-alpha-50"
+      }
+    },
+    "gray-50-alpha-15": {
+      "$type": "color",
+      "$value": "rgba(255,255,255,0.15)",
+      "$description": "Semi-transparent gray (\u03b1=0.15)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-50-alpha-15"
+      }
+    },
+    "gray-50-alpha-85": {
+      "$type": "color",
+      "$value": "rgba(255,255,255,0.85)",
+      "$description": "Semi-transparent gray (\u03b1=0.85)",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-50-alpha-85"
+      }
+    },
+    "gray-500-alpha-0": {
+      "$type": "color",
+      "$value": "rgba(0,0,255,0)",
+      "$description": "Semi-transparent gray (\u03b1=0.0)",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--color-gray-500-alpha-0"
+      }
+    }
+  }
+}

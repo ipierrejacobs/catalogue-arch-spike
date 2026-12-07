@@ -1,0 +1,103 @@
+{
+  "spacing": {
+    "space-inset-sm": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-2}",
+      "$description": "Semantic spacing \u2014 sm padding inset, 8px",
+      "$extensions": {
+        "shadcn-var": "--space-inset-sm",
+        "css-var": "--spacing-space-inset-sm",
+        "role": "padding",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-inset-md": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-4}",
+      "$description": "Semantic spacing \u2014 md padding inset, 16px",
+      "$extensions": {
+        "shadcn-var": "--space-inset-md",
+        "css-var": "--spacing-space-inset-md",
+        "role": "padding",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-inset-lg": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-6}",
+      "$description": "Semantic spacing \u2014 lg padding inset, 24px",
+      "$extensions": {
+        "shadcn-var": "--space-inset-lg",
+        "css-var": "--spacing-space-inset-lg",
+        "role": "padding",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-stack-sm": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-2}",
+      "$description": "Semantic spacing \u2014 sm vertical margin, 8px",
+      "$extensions": {
+        "shadcn-var": "--space-stack-sm",
+        "css-var": "--spacing-space-stack-sm",
+        "role": "vertical-margin",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-stack-md": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-4}",
+      "$description": "Semantic spacing \u2014 md vertical margin, 16px",
+      "$extensions": {
+        "shadcn-var": "--space-stack-md",
+        "css-var": "--spacing-space-stack-md",
+        "role": "vertical-margin",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-stack-lg": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-6}",
+      "$description": "Semantic spacing \u2014 lg vertical margin, 24px",
+      "$extensions": {
+        "shadcn-var": "--space-stack-lg",
+        "css-var": "--spacing-space-stack-lg",
+        "role": "vertical-margin",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-inline-sm": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-2}",
+      "$description": "Semantic spacing \u2014 sm horizontal margin, 8px",
+      "$extensions": {
+        "shadcn-var": "--space-inline-sm",
+        "css-var": "--spacing-space-inline-sm",
+        "role": "horizontal-margin",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-inline-md": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-4}",
+      "$description": "Semantic spacing \u2014 md horizontal margin, 16px",
+      "$extensions": {
+        "shadcn-var": "--space-inline-md",
+        "css-var": "--spacing-space-inline-md",
+        "role": "horizontal-margin",
+        "bootstrap-source": "spacing"
+      }
+    },
+    "space-inline-lg": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-6}",
+      "$description": "Semantic spacing \u2014 lg horizontal margin, 24px",
+      "$extensions": {
+        "shadcn-var": "--space-inline-lg",
+        "css-var": "--spacing-space-inline-lg",
+        "role": "horizontal-margin",
+        "bootstrap-source": "spacing"
+      }
+    }
+  }
+}

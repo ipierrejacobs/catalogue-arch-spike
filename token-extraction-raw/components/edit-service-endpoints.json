@@ -1,0 +1,40 @@
+{
+  "endpoints-form": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Form background (Bootstrap bg-white)",
+      "$extensions": {
+        "css-var": "--color-endpoints-form-background",
+        "usage-count": 9
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-sm}",
+      "$description": "Form field padding (Bootstrap mt-2 context)",
+      "$extensions": {
+        "css-var": "--spacing-endpoints-form-padding",
+        "usage-count": 150
+      }
+    },
+    "spacing": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Inter-section spacing (Bootstrap mt-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-endpoints-form-spacing",
+        "usage-count": 156
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Input/container border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--endpoints-form-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

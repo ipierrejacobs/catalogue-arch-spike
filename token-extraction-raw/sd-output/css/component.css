@@ -1,0 +1,51 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+/* Component design tokens for Base UI */
+/* These are scoped CSS custom properties consumed by component stylesheets. */
+/* Do not use in Tailwind utility classes — use semantic tokens instead. */
+:root {
+  --collaborations-background: oklch(1.0000 0.0000 0.00);
+  --collaborations-foreground: oklch(0.2435 0.0000 0.00);
+  --collaborations-padding: 1rem;
+  --collaborations-radius: 0.25rem;
+  --prompt-form-foreground-info: oklch(0.6552 0.1105 212.17);
+  --prompt-form-foreground-success-raw: oklch(0.7310 0.2374 140.41);
+  --prompt-form-padding: 1rem;
+  --prompt-form-radius: 0.25rem;
+  --data-elements-form-background: oklch(1.0000 0.0000 0.00);
+  --data-elements-form-opacity: 1;
+  --data-elements-form-spacing-reset: 0;
+  --endpoints-form-background: oklch(1.0000 0.0000 0.00);
+  --endpoints-form-padding: 0.5rem;
+  --endpoints-form-spacing: 1rem;
+  --endpoints-form-radius: 0.25rem;
+  --tab-background: oklch(1.0000 0.0000 0.00);
+  --tab-padding: 1rem;
+  --tab-radius: 0.25rem;
+  --search-form-background: oklch(1.0000 0.0000 0.00);
+  --search-form-padding: 1rem;
+  --search-form-spacing-compact: 0.5rem;
+  --search-form-radius: 0.25rem;
+  --policy-table-opacity: 1;
+  --policy-table-spacing-top: 1rem;
+  --policy-table-spacing-bottom: 1.5rem;
+  --policy-table-radius: 0.25rem;
+  --search-result-list-shadow: 0px 3px 6px 0px rgba(0,0,0,0.16), 0px 3px 6px 0px rgba(0,0,0,0.23);
+  --search-result-list-radius: 0.25rem;
+  --search-result-list-padding: 1rem;
+  --search-result-list-spacing-gap: 0.5rem;
+  --search-result-foreground: oklch(0.2435 0.0000 0.00);
+  --search-result-foreground-muted: oklch(0.5575 0.0165 244.89);
+  --search-result-shadow: 0px 3px 6px 0px rgba(0,0,0,0.16), 0px 3px 6px 0px rgba(0,0,0,0.23);
+  --search-result-radius: 0.25rem;
+  --search-result-padding: 1rem;
+  --search-result-spacing-tight: 0.5rem;
+  --search-result-spacing-section: 1.5rem;
+  --search-result-spacing-inline: 0.25rem;
+  --modal-foreground-muted: oklch(0.5575 0.0165 244.89);
+  --modal-spacing-inline: 0.25rem;
+  --modal-spacing-top: 3rem;
+  --modal-radius: 0.25rem;
+}
