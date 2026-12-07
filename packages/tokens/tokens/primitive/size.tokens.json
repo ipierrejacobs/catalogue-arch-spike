@@ -1,0 +1,17 @@
+{
+	"prim": {
+		"size": {
+			"$type": "dimension",
+			"control": {
+				"sm": { "$value": "1.75rem" },
+				"md": { "$value": "2.25rem" },
+				"lg": { "$value": "2.75rem" }
+			},
+			"row": {
+				"compact": { "$value": "2.25rem" },
+				"default": { "$value": "2.75rem" },
+				"comfortable": { "$value": "3.25rem" }
+			}
+		}
+	}
+}

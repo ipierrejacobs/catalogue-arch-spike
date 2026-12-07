@@ -1,0 +1,10 @@
+{
+	"sem": {
+		"density": {
+			"$type": "dimension",
+			"row-height": { "$value": "{prim.size.row.compact}" },
+			"cell-px": { "$value": "{prim.space.2}" },
+			"cell-py": { "$value": "{prim.space.1}" }
+		}
+	}
+}

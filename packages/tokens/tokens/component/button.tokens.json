@@ -1,0 +1,65 @@
+{
+	"cmp": {
+		"button": {
+			"radius": {
+				"$type": "dimension",
+				"$value": "{sem.radius.control}"
+			},
+			"font-weight": {
+				"$type": "fontWeight",
+				"$value": "{sem.font.weight.strong}"
+			},
+			"h": {
+				"$type": "dimension",
+				"sm": { "$value": "{sem.control.height.sm}" },
+				"md": { "$value": "{sem.control.height.md}" },
+				"lg": { "$value": "{sem.control.height.lg}" }
+			},
+			"px": {
+				"$type": "dimension",
+				"sm": { "$value": "{sem.space.inset.sm}" },
+				"md": { "$value": "{sem.space.inset.md}" },
+				"lg": { "$value": "{sem.space.inset.lg}" }
+			},
+			"text": {
+				"$type": "dimension",
+				"sm": { "$value": "{sem.text.size.sm}" },
+				"md": { "$value": "{sem.text.size.md}" },
+				"lg": { "$value": "{sem.text.size.lg}" }
+			},
+			"primary": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.accent.default}" },
+				"bg-hover": { "$value": "{sem.color.accent.hover}" },
+				"bg-active": { "$value": "{sem.color.accent.active}" },
+				"fg": { "$value": "{sem.color.fg.on-accent}" }
+			},
+			"secondary": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.bg.surface}" },
+				"bg-hover": { "$value": "{sem.color.bg.hover}" },
+				"fg": { "$value": "{sem.color.fg.primary}" },
+				"border": { "$value": "{sem.color.border.strong}" }
+			},
+			"soft": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.bg.subtle}" },
+				"bg-hover": { "$value": "{sem.color.bg.hover}" },
+				"fg": { "$value": "{sem.color.fg.primary}" },
+				"border": { "$value": "{sem.color.border.default}" }
+			},
+			"ghost": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.bg.transparent}" },
+				"bg-hover": { "$value": "{sem.color.bg.hover}" },
+				"fg": { "$value": "{sem.color.fg.secondary}" }
+			},
+			"danger": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.danger.default}" },
+				"bg-hover": { "$value": "{sem.color.danger.hover}" },
+				"fg": { "$value": "{sem.color.fg.on-accent}" }
+			}
+		}
+	}
+}

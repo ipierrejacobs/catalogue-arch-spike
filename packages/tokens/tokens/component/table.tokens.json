@@ -1,0 +1,48 @@
+{
+	"cmp": {
+		"table": {
+			"bg": {
+				"$type": "color",
+				"$value": "{sem.color.bg.surface}"
+			},
+			"header": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.bg.subtle}" },
+				"fg": { "$value": "{sem.color.fg.secondary}" }
+			},
+			"row": {
+				"$type": "color",
+				"bg": { "$value": "{sem.color.bg.surface}" },
+				"hover-bg": { "$value": "{sem.color.bg.hover}" },
+				"selected-bg": { "$value": "{sem.color.bg.selected}" }
+			},
+			"border": {
+				"$type": "color",
+				"$value": "{sem.color.border.default}"
+			},
+			"radius": {
+				"$type": "dimension",
+				"$value": "{sem.radius.surface}"
+			},
+			"row-height": {
+				"$type": "dimension",
+				"$value": "{sem.density.row-height}"
+			},
+			"cell-px": {
+				"$type": "dimension",
+				"$value": "{sem.density.cell-px}"
+			},
+			"cell-py": {
+				"$type": "dimension",
+				"$value": "{sem.density.cell-py}"
+			},
+			"cell": {
+				"$type": "color",
+				"edit-ring": { "$value": "{sem.color.border.focus}" },
+				"saving-bg": { "$value": "{sem.color.accent.subtle}" },
+				"error-bg": { "$value": "{sem.color.danger.subtle}" },
+				"error-ring": { "$value": "{sem.color.danger.default}" }
+			}
+		}
+	}
+}

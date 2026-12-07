@@ -1,0 +1,37 @@
+{
+	"prim": {
+		"font": {
+			"sans": {
+				"$type": "fontFamily",
+				"$value": [
+					"Inter",
+					"ui-sans-serif",
+					"system-ui",
+					"-apple-system",
+					"sans-serif"
+				]
+			},
+			"mono": {
+				"$type": "fontFamily",
+				"$value": [
+					"JetBrains Mono",
+					"ui-monospace",
+					"SFMono-Regular",
+					"monospace"
+				]
+			},
+			"weight": {
+				"$type": "fontWeight",
+				"normal": { "$value": 400 },
+				"medium": { "$value": 500 },
+				"semibold": { "$value": 600 }
+			}
+		},
+		"text": {
+			"$type": "dimension",
+			"xs": { "$value": "0.75rem" },
+			"sm": { "$value": "0.875rem" },
+			"base": { "$value": "1rem" }
+		}
+	}
+}

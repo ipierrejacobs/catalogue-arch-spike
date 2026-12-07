@@ -51,3 +51,7 @@ run = "pnpm typecheck"
 [tasks.verify]
 description = "Pre-commit gate: lint + typecheck + unit tests"
 depends = ["lint", "typecheck", "test"]
+
+[tasks."tokens:build"]
+description = "Build DTCG 2025.10 tokens via Style Dictionary v5 into packages/tokens/src/tokens.css"
+run = "pnpm tokens:build"
