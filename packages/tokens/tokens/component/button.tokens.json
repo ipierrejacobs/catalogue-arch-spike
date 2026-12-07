@@ -3,62 +3,62 @@
 		"button": {
 			"radius": {
 				"$type": "dimension",
-				"$value": "{sem.radius.control}"
+				"$value": "{radius.control}"
 			},
 			"font-weight": {
 				"$type": "fontWeight",
-				"$value": "{sem.font.weight.strong}"
+				"$value": "{font.weight.strong}"
 			},
 			"h": {
 				"$type": "dimension",
-				"sm": { "$value": "{sem.control.height.sm}" },
-				"md": { "$value": "{sem.control.height.md}" },
-				"lg": { "$value": "{sem.control.height.lg}" }
+				"sm": { "$value": "{control.height.sm}" },
+				"md": { "$value": "{control.height.md}" },
+				"lg": { "$value": "{control.height.lg}" }
 			},
 			"px": {
 				"$type": "dimension",
-				"sm": { "$value": "{sem.space.inset.sm}" },
-				"md": { "$value": "{sem.space.inset.md}" },
-				"lg": { "$value": "{sem.space.inset.lg}" }
+				"sm": { "$value": "{control.px.sm}" },
+				"md": { "$value": "{control.px.md}" },
+				"lg": { "$value": "{control.px.lg}" }
 			},
 			"text": {
 				"$type": "dimension",
-				"sm": { "$value": "{sem.text.size.sm}" },
-				"md": { "$value": "{sem.text.size.md}" },
-				"lg": { "$value": "{sem.text.size.lg}" }
+				"sm": { "$value": "{text.size.sm}" },
+				"md": { "$value": "{text.size.md}" },
+				"lg": { "$value": "{text.size.lg}" }
 			},
 			"primary": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.accent.default}" },
-				"bg-hover": { "$value": "{sem.color.accent.hover}" },
-				"bg-active": { "$value": "{sem.color.accent.active}" },
-				"fg": { "$value": "{sem.color.fg.on-accent}" }
+				"bg": { "$value": "{primary}" },
+				"bg-hover": { "$value": "{primary-hover}" },
+				"bg-active": { "$value": "{primary-active}" },
+				"fg": { "$value": "{primary-foreground}" }
 			},
 			"secondary": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.bg.surface}" },
-				"bg-hover": { "$value": "{sem.color.bg.hover}" },
-				"fg": { "$value": "{sem.color.fg.primary}" },
-				"border": { "$value": "{sem.color.border.strong}" }
+				"bg": { "$value": "{card}" },
+				"bg-hover": { "$value": "{surface-hover}" },
+				"fg": { "$value": "{foreground}" },
+				"border": { "$value": "{border-strong}" }
 			},
 			"soft": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.bg.subtle}" },
-				"bg-hover": { "$value": "{sem.color.bg.hover}" },
-				"fg": { "$value": "{sem.color.fg.primary}" },
-				"border": { "$value": "{sem.color.border.default}" }
+				"bg": { "$value": "{muted}" },
+				"bg-hover": { "$value": "{surface-hover}" },
+				"fg": { "$value": "{foreground}" },
+				"border": { "$value": "{border}" }
 			},
 			"ghost": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.bg.transparent}" },
-				"bg-hover": { "$value": "{sem.color.bg.hover}" },
-				"fg": { "$value": "{sem.color.fg.secondary}" }
+				"bg": { "$value": "{surface-transparent}" },
+				"bg-hover": { "$value": "{surface-hover}" },
+				"fg": { "$value": "{muted-foreground}" }
 			},
 			"danger": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.danger.default}" },
-				"bg-hover": { "$value": "{sem.color.danger.hover}" },
-				"fg": { "$value": "{sem.color.fg.on-accent}" }
+				"bg": { "$value": "{destructive}" },
+				"bg-hover": { "$value": "{destructive-hover}" },
+				"fg": { "$value": "{destructive-foreground}" }
 			}
 		}
 	}
