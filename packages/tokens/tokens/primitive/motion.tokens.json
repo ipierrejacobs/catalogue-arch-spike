@@ -1,0 +1,48 @@
+{
+	"prim": {
+		"motion": {
+			"duration": {
+				"$type": "duration",
+				"fast": {
+					"$value": "100ms",
+					"$description": "Fast transition — 100ms (usage-count: 64)"
+				},
+				"normal": {
+					"$value": "150ms",
+					"$description": "Normal transition — 150ms (usage-count: 161)"
+				},
+				"slow": {
+					"$value": "250ms",
+					"$description": "Slow transition — 250ms (usage-count: 4)"
+				},
+				"deliberate": {
+					"$value": "400ms",
+					"$description": "Deliberate animation — 400ms (usage-count: 5)"
+				}
+			},
+			"ease": {
+				"$type": "cubicBezier",
+				"in-out": {
+					"$value": "cubic-bezier(0.4, 0, 0.2, 1)",
+					"$description": "Standard ease-in-out — smooth acceleration and deceleration (usage-count: 213)"
+				},
+				"linear": {
+					"$value": "cubic-bezier(0, 0, 1, 1)",
+					"$description": "Linear — constant speed, no easing (usage-count: 24)"
+				},
+				"default": {
+					"$value": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+					"$description": "Browser default ease — slight acceleration then deceleration (usage-count: 29)"
+				},
+				"out": {
+					"$value": "cubic-bezier(0.16, 1, 0.3, 1)",
+					"$description": "Ease-out — decelerates into resting position (usage-count: 4)"
+				},
+				"in": {
+					"$value": "cubic-bezier(0.42, 0, 1, 1)",
+					"$description": "Ease-in — accelerates from resting position (usage-count: 5)"
+				}
+			}
+		}
+	}
+}

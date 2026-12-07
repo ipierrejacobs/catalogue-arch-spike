@@ -2,9 +2,26 @@
 	"prim": {
 		"radius": {
 			"$type": "dimension",
-			"sm": { "$value": "0.25rem" },
-			"md": { "$value": "0.375rem" },
-			"lg": { "$value": "0.5rem" }
+			"none": {
+				"$value": "0",
+				"$description": "No rounding — sharp corners (usage-count: 80)"
+			},
+			"sm": {
+				"$value": "0.25rem",
+				"$description": "Small radius — 4px (usage-count: 10)"
+			},
+			"md": {
+				"$value": "0.375rem",
+				"$description": "Medium radius — 6px (usage-count: 43)"
+			},
+			"lg": {
+				"$value": "0.5rem",
+				"$description": "Large radius — 8px (usage-count: 10)"
+			},
+			"full": {
+				"$value": "50%",
+				"$description": "Full radius — circular / pill shape (usage-count: 7)"
+			}
 		}
 	}
 }

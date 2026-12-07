@@ -2,45 +2,183 @@
 	"prim": {
 		"color": {
 			"$type": "color",
-			"slate": {
-				"0": { "$value": "#ffffff" },
-				"50": { "$value": "#f8fafc" },
-				"100": { "$value": "#f1f5f9" },
-				"200": { "$value": "#e2e8f0" },
-				"300": { "$value": "#cbd5e1" },
-				"400": { "$value": "#94a3b8" },
-				"500": { "$value": "#64748b" },
-				"600": { "$value": "#475569" },
-				"700": { "$value": "#334155" },
-				"800": { "$value": "#1e293b" },
-				"900": { "$value": "#0f172a" },
-				"950": { "$value": "#020617" }
+			"white": {
+				"$value": "#ffffff",
+				"$description": "Pure white (relabelled from extracted gray-50; usage-count: 328)"
 			},
-			"blue": {
-				"50": { "$value": "#eff6ff" },
-				"100": { "$value": "#dbeafe" },
-				"500": { "$value": "#3b82f6" },
-				"600": { "$value": "#2563eb" },
-				"700": { "$value": "#1d4ed8" },
-				"800": { "$value": "#1e40af" }
-			},
-			"emerald": {
-				"50": { "$value": "#ecfdf5" },
-				"600": { "$value": "#059669" }
-			},
-			"amber": {
-				"50": { "$value": "#fffbeb" },
-				"600": { "$value": "#d97706" }
-			},
-			"red": {
-				"50": { "$value": "#fef2f2" },
-				"100": { "$value": "#fee2e2" },
-				"600": { "$value": "#dc2626" },
-				"700": { "$value": "#b91c1c" }
+			"black": {
+				"$value": "#000000",
+				"$description": "Pure black (relabelled from extracted gray-900; usage-count: 20)"
 			},
 			"transparent": {
 				"$value": "transparent",
-				"$description": "Added in Stage 0 so sem.color.bg.transparent aliases a primitive rather than using a raw keyword in component tier."
+				"$description": "Transparent keyword carried from Stage 0; absorbs gray-900-alpha-0 and gray-500-alpha-0"
+			},
+			"gray": {
+				"100": {
+					"$value": "#e8e8e8",
+					"$description": "Gray scale step 100 (usage-count: 54)"
+				},
+				"200": {
+					"$value": "#cccccc",
+					"$description": "Gray scale step 200 (usage-count: 148)"
+				},
+				"300": {
+					"$value": "#adb5bd",
+					"$description": "Gray scale step 300 (usage-count: 6)"
+				},
+				"400": {
+					"$value": "#949494",
+					"$description": "Gray scale step 400 (usage-count: 43)"
+				},
+				"500": {
+					"$value": "#6c757d",
+					"$description": "Gray scale step 500 (usage-count: 39)"
+				},
+				"600": {
+					"$value": "#545b62",
+					"$description": "Gray scale step 600 (usage-count: 5)"
+				},
+				"700": {
+					"$value": "#4f4f4f",
+					"$description": "Gray scale step 700 (usage-count: 46)"
+				},
+				"800": {
+					"$value": "#202020",
+					"$description": "Gray scale step 800 (usage-count: 88)"
+				}
+			},
+			"blue": {
+				"50": {
+					"$value": "#eff6ff",
+					"$description": "Blue scale step 50 (usage-count: 18)"
+				},
+				"100": {
+					"$value": "#dbeafe",
+					"$description": "Blue scale step 100 (usage-count: 28)"
+				},
+				"200": {
+					"$value": "#b2d7ff",
+					"$description": "Blue scale step 200 (usage-count: 5)"
+				},
+				"300": {
+					"$value": "#638efe",
+					"$description": "Blue scale step 300 (usage-count: 45)"
+				},
+				"400": {
+					"$value": "#366bf1",
+					"$description": "Blue scale step 400 (usage-count: 97)"
+				},
+				"500": {
+					"$value": "#3b82f6",
+					"$description": "Blue scale step 500 (usage-count: 45)"
+				},
+				"600": {
+					"$value": "#2563eb",
+					"$description": "Blue scale step 600 (usage-count: 5)"
+				},
+				"700": {
+					"$value": "#004085",
+					"$description": "Blue scale step 700 (usage-count: 5)"
+				},
+				"800": {
+					"$value": "#02123d",
+					"$description": "Blue scale step 800 (usage-count: 45)"
+				}
+			},
+			"teal": {
+				"200": {
+					"$value": "#abdde5",
+					"$description": "Teal scale step 200 (usage-count: 4)"
+				},
+				"500": {
+					"$value": "#14b8a6",
+					"$description": "Teal scale step 500 (usage-count: 7)"
+				},
+				"600": {
+					"$value": "#17a2b8",
+					"$description": "Teal scale step 600 (usage-count: 17)"
+				},
+				"700": {
+					"$value": "#00786f",
+					"$description": "Teal scale step 700 (usage-count: 45)"
+				},
+				"800": {
+					"$value": "#0c5460",
+					"$description": "Teal scale step 800 (usage-count: 5)"
+				}
+			},
+			"green": {
+				"200": {
+					"$value": "#b1dfbb",
+					"$description": "Green scale step 200 (usage-count: 4)"
+				},
+				"500": {
+					"$value": "#8bc34a",
+					"$description": "Green scale step 500 (usage-count: 80)"
+				},
+				"600": {
+					"$value": "#28a745",
+					"$description": "Green scale step 600 (usage-count: 31)"
+				},
+				"700": {
+					"$value": "#497615",
+					"$description": "Green scale step 700 (usage-count: 45)"
+				},
+				"800": {
+					"$value": "#155724",
+					"$description": "Green scale step 800 (usage-count: 5)"
+				}
+			},
+			"red": {
+				"200": {
+					"$value": "#f1b1b7",
+					"$description": "Red scale step 200 (usage-count: 4)"
+				},
+				"500": {
+					"$value": "#dc3545",
+					"$description": "Red scale step 500 (usage-count: 30)"
+				},
+				"600": {
+					"$value": "#ce0022",
+					"$description": "Red scale step 600 (usage-count: 45)"
+				},
+				"700": {
+					"$value": "#721c24",
+					"$description": "Red scale step 700 (usage-count: 5)"
+				}
+			},
+			"purple": {
+				"500": {
+					"$value": "#b538b2",
+					"$description": "Purple scale step 500 (usage-count: 7)"
+				},
+				"600": {
+					"$value": "#7b1fa2",
+					"$description": "Purple scale step 600 (usage-count: 45)"
+				}
+			},
+			"orange": {
+				"200": {
+					"$value": "#ffe7a0",
+					"$description": "Orange scale step 200 (usage-count: 4)"
+				},
+				"400": {
+					"$value": "#ffa723",
+					"$description": "Orange scale step 400 (usage-count: 101)"
+				},
+				"500": {
+					"$value": "#ffc107",
+					"$description": "Orange scale step 500 (usage-count: 17)"
+				},
+				"600": {
+					"$value": "#dd6e00",
+					"$description": "Orange scale step 600 (usage-count: 90)"
+				},
+				"700": {
+					"$value": "#856404",
+					"$description": "Orange scale step 700 (usage-count: 5)"
+				}
 			}
 		}
 	}
