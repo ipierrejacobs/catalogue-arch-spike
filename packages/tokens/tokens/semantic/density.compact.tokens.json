@@ -1,10 +1,20 @@
 {
-	"sem": {
-		"density": {
-			"$type": "dimension",
-			"row-height": { "$value": "{prim.size.row.compact}" },
-			"cell-px": { "$value": "{prim.space.2}" },
-			"cell-py": { "$value": "{prim.space.1}" }
+	"density": {
+		"$type": "dimension",
+		"row-height": {
+			"$value": "{prim.size.row.compact}",
+			"$description": "Compact table row height (carried from Stage 0; not in extraction)",
+			"$extensions": { "invented-for-mode": "density" }
+		},
+		"cell-px": {
+			"$value": "{prim.space.2}",
+			"$description": "Compact table cell horizontal padding (carried from Stage 0; not in extraction)",
+			"$extensions": { "invented-for-mode": "density" }
+		},
+		"cell-py": {
+			"$value": "{prim.space.1}",
+			"$description": "Compact table cell vertical padding (carried from Stage 0; not in extraction)",
+			"$extensions": { "invented-for-mode": "density" }
 		}
 	}
 }

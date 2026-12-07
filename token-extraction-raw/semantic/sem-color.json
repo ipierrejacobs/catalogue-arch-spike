@@ -1,0 +1,287 @@
+{
+  "color": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Default page background, maps to Bootstrap bg-white/bg-light",
+      "$extensions": {
+        "shadcn-var": "--background",
+        "css-var": "--color-background",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "light"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": "{color.gray-800}",
+      "$description": "Default text colour on background (Bootstrap dark intent; nearest available primitive)",
+      "$extensions": {
+        "shadcn-var": "--foreground",
+        "css-var": "--color-foreground",
+        "hsl-value": "0 0% 12.5%",
+        "bootstrap-source": "dark"
+      }
+    },
+    "card": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Card surface background",
+      "$extensions": {
+        "shadcn-var": "--card",
+        "css-var": "--color-card",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "white"
+      }
+    },
+    "card-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-900}",
+      "$description": "Text colour on card surfaces",
+      "$extensions": {
+        "shadcn-var": "--card-foreground",
+        "css-var": "--color-card-foreground",
+        "hsl-value": "0 0% 0.0%",
+        "bootstrap-source": "black"
+      }
+    },
+    "popover": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Popover/dropdown surface background",
+      "$extensions": {
+        "shadcn-var": "--popover",
+        "css-var": "--color-popover",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "white"
+      }
+    },
+    "popover-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-900}",
+      "$description": "Text colour on popover surfaces",
+      "$extensions": {
+        "shadcn-var": "--popover-foreground",
+        "css-var": "--color-popover-foreground",
+        "hsl-value": "0 0% 0.0%",
+        "bootstrap-source": "black"
+      }
+    },
+    "primary": {
+      "$type": "color",
+      "$value": "{color.blue-400}",
+      "$description": "Primary action colour (Bootstrap primary intent; #007bff displaced by higher-usage blue-400)",
+      "$extensions": {
+        "shadcn-var": "--primary",
+        "css-var": "--color-primary",
+        "hsl-value": "223 87.0% 57.8%",
+        "bootstrap-source": "primary"
+      }
+    },
+    "primary-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Text colour on primary surfaces (white, WCAG AA verified)",
+      "$extensions": {
+        "shadcn-var": "--primary-foreground",
+        "css-var": "--color-primary-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "primary"
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.gray-500}",
+      "$description": "Secondary action colour (Bootstrap secondary exact match)",
+      "$extensions": {
+        "shadcn-var": "--secondary",
+        "css-var": "--color-secondary",
+        "hsl-value": "208 7.3% 45.7%",
+        "bootstrap-source": "secondary"
+      }
+    },
+    "secondary-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Text colour on secondary surfaces (white, WCAG AA verified)",
+      "$extensions": {
+        "shadcn-var": "--secondary-foreground",
+        "css-var": "--color-secondary-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "secondary"
+      }
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "{color.blue-50}",
+      "$description": "Muted/subdued surface (Bootstrap light exact match; classified blue-50 due to slight blue tint)",
+      "$extensions": {
+        "shadcn-var": "--muted",
+        "css-var": "--color-muted",
+        "hsl-value": "210 16.7% 97.6%",
+        "bootstrap-source": "light"
+      }
+    },
+    "muted-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-500}",
+      "$description": "Text colour on muted surfaces; sourced from react-components bootstrap-text-muted (usage=32)",
+      "$extensions": {
+        "shadcn-var": "--muted-foreground",
+        "css-var": "--color-muted-foreground",
+        "hsl-value": "208 7.3% 45.7%",
+        "bootstrap-source": "muted"
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{color.teal-600}",
+      "$description": "Accent colour mapped from Bootstrap info (exact match)",
+      "$extensions": {
+        "shadcn-var": "--accent",
+        "css-var": "--color-accent",
+        "hsl-value": "188 77.4% 40.6%",
+        "bootstrap-source": "info"
+      }
+    },
+    "accent-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Text colour on accent surfaces (white, WCAG AA verified)",
+      "$extensions": {
+        "shadcn-var": "--accent-foreground",
+        "css-var": "--color-accent-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "info"
+      }
+    },
+    "destructive": {
+      "$type": "color",
+      "$value": "{color.red-500}",
+      "$description": "Destructive/error state colour (Bootstrap danger exact match)",
+      "$extensions": {
+        "shadcn-var": "--destructive",
+        "css-var": "--color-destructive",
+        "hsl-value": "354 70.2% 53.4%",
+        "bootstrap-source": "danger"
+      }
+    },
+    "destructive-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Text colour on destructive surfaces (white, WCAG AA verified)",
+      "$extensions": {
+        "shadcn-var": "--destructive-foreground",
+        "css-var": "--color-destructive-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "danger"
+      }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.blue-100}",
+      "$description": "Default border colour (Bootstrap border exact match; classified blue-100 due to slight blue tint)",
+      "$extensions": {
+        "shadcn-var": "--border",
+        "css-var": "--color-border",
+        "hsl-value": "210 13.8% 88.6%",
+        "bootstrap-source": "border"
+      }
+    },
+    "input": {
+      "$type": "color",
+      "$value": "{color.gray-200}",
+      "$description": "Form input border colour (Bootstrap #ced4da nearest available: gray-200=#cccccc)",
+      "$extensions": {
+        "shadcn-var": "--input",
+        "css-var": "--color-input",
+        "hsl-value": "0 0% 80.0%",
+        "bootstrap-source": "input"
+      }
+    },
+    "ring": {
+      "$type": "color",
+      "$value": "{color.blue-400}",
+      "$description": "Focus ring colour (Bootstrap focus ring uses primary colour)",
+      "$extensions": {
+        "shadcn-var": "--ring",
+        "css-var": "--color-ring",
+        "hsl-value": "223 87.0% 57.8%",
+        "bootstrap-source": "primary"
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.green-600}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Bootstrap success exact match.",
+      "$extensions": {
+        "shadcn-var": "--success",
+        "css-var": "--color-success",
+        "hsl-value": "134 61.4% 40.5%",
+        "bootstrap-source": "success"
+      }
+    },
+    "success-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Text on success surfaces (white, WCAG AA verified).",
+      "$extensions": {
+        "shadcn-var": "--success-foreground",
+        "css-var": "--color-success-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "success"
+      }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{color.orange-500}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Bootstrap warning exact match.",
+      "$extensions": {
+        "shadcn-var": "--warning",
+        "css-var": "--color-warning",
+        "hsl-value": "45 100.0% 51.4%",
+        "bootstrap-source": "warning"
+      }
+    },
+    "warning-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-900}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Text on warning surfaces (black, WCAG AA verified).",
+      "$extensions": {
+        "shadcn-var": "--warning-foreground",
+        "css-var": "--color-warning-foreground",
+        "hsl-value": "0 0% 0.0%",
+        "bootstrap-source": "warning"
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{color.teal-600}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Bootstrap info exact match (accent also maps to info; kept separate for alert/badge usage).",
+      "$extensions": {
+        "shadcn-var": "--info",
+        "css-var": "--color-info",
+        "hsl-value": "188 77.4% 40.6%",
+        "bootstrap-source": "info"
+      }
+    },
+    "info-foreground": {
+      "$type": "color",
+      "$value": "{color.gray-50}",
+      "$description": "Custom extension \u2014 not a native ShadCN token. Text on info surfaces (white, WCAG AA verified).",
+      "$extensions": {
+        "shadcn-var": "--info-foreground",
+        "css-var": "--color-info-foreground",
+        "hsl-value": "0 0% 100.0%",
+        "bootstrap-source": "info"
+      }
+    }
+  },
+  "$extensions": {
+    "displacement-decisions": {
+      "primary": "accepted #366bf1",
+      "foreground": "accepted #202020",
+      "input": "accepted #cccccc",
+      "decided-at": "2026-03-30"
+    }
+  }
+}

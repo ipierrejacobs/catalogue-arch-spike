@@ -1,0 +1,7 @@
+{
+  "elevation-raised": {
+    "$type": "shadow",
+    "$value": "{elevation.elevation-2}",
+    "$description": "Raised surface — cards and panels. Resolves the bootstrap-shadow forward reference from react-components.json."
+  }
+}

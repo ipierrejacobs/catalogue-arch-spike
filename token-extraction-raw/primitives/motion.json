@@ -1,0 +1,94 @@
+{
+  "motion": {
+    "duration-fast": {
+      "$type": "duration",
+      "$value": "100ms",
+      "$description": "Fast transition \u2014 100ms (Bootstrap default)",
+      "$extensions": {
+        "usage-count": 64,
+        "bootstrap-default": false,
+        "css-var": "--duration-fast"
+      }
+    },
+    "duration-normal": {
+      "$type": "duration",
+      "$value": "150ms",
+      "$description": "Normal transition \u2014 150ms",
+      "$extensions": {
+        "usage-count": 161,
+        "bootstrap-default": false,
+        "css-var": "--duration-normal"
+      }
+    },
+    "duration-slow": {
+      "$type": "duration",
+      "$value": "250ms",
+      "$description": "Slow transition \u2014 250ms",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--duration-slow"
+      }
+    },
+    "duration-deliberate": {
+      "$type": "duration",
+      "$value": "400ms",
+      "$description": "Deliberate animation \u2014 400ms",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--duration-deliberate"
+      }
+    },
+    "ease-in-out": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "$description": "Standard ease-in-out \u2014 smooth acceleration and deceleration",
+      "$extensions": {
+        "usage-count": 213,
+        "bootstrap-default": false,
+        "css-var": "--ease-in-out"
+      }
+    },
+    "ease-linear": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0, 0, 1, 1)",
+      "$description": "Linear \u2014 constant speed, no easing",
+      "$extensions": {
+        "usage-count": 24,
+        "bootstrap-default": false,
+        "css-var": "--ease-linear"
+      }
+    },
+    "ease-default": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+      "$description": "Browser default ease \u2014 slight acceleration then deceleration",
+      "$extensions": {
+        "usage-count": 29,
+        "bootstrap-default": false,
+        "css-var": "--ease-default"
+      }
+    },
+    "ease-out": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "$description": "Ease-out \u2014 decelerates into resting position",
+      "$extensions": {
+        "usage-count": 4,
+        "bootstrap-default": false,
+        "css-var": "--ease-out"
+      }
+    },
+    "ease-in": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.42, 0, 1, 1)",
+      "$description": "Ease-in \u2014 accelerates from resting position",
+      "$extensions": {
+        "usage-count": 5,
+        "bootstrap-default": false,
+        "css-var": "--ease-in"
+      }
+    }
+  }
+}

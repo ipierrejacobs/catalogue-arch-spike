@@ -1,45 +1,200 @@
 {
-	"sem": {
-		"color": {
-			"$type": "color",
-			"bg": {
-				"canvas": { "$value": "{prim.color.slate.50}" },
-				"surface": { "$value": "{prim.color.slate.0}" },
-				"subtle": { "$value": "{prim.color.slate.100}" },
-				"hover": { "$value": "{prim.color.slate.100}" },
-				"selected": { "$value": "{prim.color.blue.50}" },
-				"transparent": { "$value": "{prim.color.transparent}" }
-			},
-			"fg": {
-				"primary": { "$value": "{prim.color.slate.900}" },
-				"secondary": { "$value": "{prim.color.slate.600}" },
-				"muted": { "$value": "{prim.color.slate.500}" },
-				"on-accent": { "$value": "{prim.color.slate.0}" }
-			},
-			"accent": {
-				"default": { "$value": "{prim.color.blue.600}" },
-				"hover": { "$value": "{prim.color.blue.700}" },
-				"active": { "$value": "{prim.color.blue.800}" },
-				"subtle": { "$value": "{prim.color.blue.100}" }
-			},
-			"danger": {
-				"default": { "$value": "{prim.color.red.600}" },
-				"hover": { "$value": "{prim.color.red.700}" },
-				"subtle": { "$value": "{prim.color.red.50}" }
-			},
-			"success": {
-				"fg": { "$value": "{prim.color.emerald.600}" },
-				"subtle": { "$value": "{prim.color.emerald.50}" }
-			},
-			"warning": {
-				"fg": { "$value": "{prim.color.amber.600}" },
-				"subtle": { "$value": "{prim.color.amber.50}" }
-			},
-			"border": {
-				"default": { "$value": "{prim.color.slate.200}" },
-				"strong": { "$value": "{prim.color.slate.300}" },
-				"focus": { "$value": "{prim.color.blue.500}" }
-			}
+	"background": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Default page background, maps to Bootstrap bg-white/bg-light"
+	},
+	"foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.800}",
+		"$description": "Default text colour on background (Bootstrap dark intent; accepted #202020)"
+	},
+	"card": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Card surface background"
+	},
+	"card-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.black}",
+		"$description": "Text colour on card surfaces"
+	},
+	"popover": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Popover/dropdown surface background"
+	},
+	"popover-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.black}",
+		"$description": "Text colour on popover surfaces"
+	},
+	"primary": {
+		"$type": "color",
+		"$value": "{prim.color.blue.400}",
+		"$description": "Primary action colour (OPEN displacement: #366bf1 vs Bootstrap #007bff)"
+	},
+	"primary-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Text colour on primary surfaces (white, WCAG AA verified)"
+	},
+	"primary-hover": {
+		"$type": "color",
+		"$value": "{prim.color.blue.600}",
+		"$description": "Primary action hover background"
+	},
+	"primary-active": {
+		"$type": "color",
+		"$value": "{prim.color.blue.700}",
+		"$description": "Primary action active/pressed background"
+	},
+	"primary-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.blue.100}",
+		"$description": "Subtle primary surface tint (e.g. table saving indicator)"
+	},
+	"secondary": {
+		"$type": "color",
+		"$value": "{prim.color.gray.500}",
+		"$description": "Secondary action colour (Bootstrap secondary exact match)"
+	},
+	"secondary-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Text colour on secondary surfaces (white, WCAG AA verified)"
+	},
+	"muted": {
+		"$type": "color",
+		"$value": "{prim.color.blue.50}",
+		"$description": "Muted/subdued surface (Bootstrap light exact match)"
+	},
+	"muted-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.500}",
+		"$description": "Text colour on muted surfaces"
+	},
+	"accent": {
+		"$type": "color",
+		"$value": "{prim.color.teal.600}",
+		"$description": "Accent colour mapped from Bootstrap info (exact match)"
+	},
+	"accent-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Text colour on accent surfaces (white)"
+	},
+	"destructive": {
+		"$type": "color",
+		"$value": "{prim.color.red.500}",
+		"$description": "Destructive/error state colour (Bootstrap danger exact match)"
+	},
+	"destructive-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Text colour on destructive surfaces (white, WCAG AA verified)"
+	},
+	"destructive-hover": {
+		"$type": "color",
+		"$value": "{prim.color.red.600}",
+		"$description": "Destructive action hover background"
+	},
+	"destructive-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.red.100}",
+		"$description": "Subtle destructive/error surface role (e.g. table error-bg)"
+	},
+	"border": {
+		"$type": "color",
+		"$value": "{prim.color.blue.100}",
+		"$description": "Default border colour (Bootstrap border exact match)"
+	},
+	"border-strong": {
+		"$type": "color",
+		"$value": "{prim.color.gray.300}",
+		"$description": "Strong control border independent of OPEN input displacement"
+	},
+	"input": {
+		"$type": "color",
+		"$value": "{prim.color.gray.200}",
+		"$description": "Form input border colour (OPEN displacement: #cccccc vs Bootstrap #ced4da)"
+	},
+	"ring": {
+		"$type": "color",
+		"$value": "{prim.color.blue.400}",
+		"$description": "Focus ring colour (apply opacity at point of use)"
+	},
+	"success": {
+		"$type": "color",
+		"$value": "{prim.color.green.600}",
+		"$description": "Custom extension — Bootstrap success exact match"
+	},
+	"success-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Custom extension — text on success surfaces (white)"
+	},
+	"success-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.green.200}",
+		"$description": "Custom extension — subtle success surface tint"
+	},
+	"warning": {
+		"$type": "color",
+		"$value": "{prim.color.orange.500}",
+		"$description": "Custom extension — Bootstrap warning exact match"
+	},
+	"warning-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.black}",
+		"$description": "Custom extension — text on warning surfaces (black, WCAG AAA verified)"
+	},
+	"warning-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.orange.200}",
+		"$description": "Custom extension — subtle warning surface tint"
+	},
+	"info": {
+		"$type": "color",
+		"$value": "{prim.color.teal.600}",
+		"$description": "Custom extension — Bootstrap info exact match"
+	},
+	"info-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Custom extension — text on info surfaces (white)"
+	},
+	"info-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.teal.200}",
+		"$description": "Custom extension — subtle info surface tint"
+	},
+	"surface-hover": {
+		"$type": "color",
+		"$value": "{prim.color.gray.100}",
+		"$description": "Interactive surface hover background"
+	},
+	"surface-selected": {
+		"$type": "color",
+		"$value": "{prim.color.blue.50}",
+		"$description": "Selected row/item surface background"
+	},
+	"surface-transparent": {
+		"$type": "color",
+		"$value": "{prim.color.transparent}",
+		"$description": "Transparent background for ghost/reset controls"
+	},
+	"overlay": {
+		"$type": "color",
+		"$value": "{prim.color.black}",
+		"$description": "Backdrop/scrim base colour; apply opacity at point of use (e.g. bg-overlay/50)"
+	},
+	"$extensions": {
+		"displacement-decisions": {
+			"primary": "OPEN — accepted #366bf1 (blue-400) vs Bootstrap #007bff pending design sign-off",
+			"input": "OPEN — accepted #cccccc (gray-200) vs Bootstrap #ced4da pending design sign-off",
+			"foreground": "accepted #202020 (gray-800)",
+			"decided-at": "2026-03-30"
 		}
 	}
 }

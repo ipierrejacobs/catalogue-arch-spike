@@ -1,0 +1,54 @@
+{
+  "elevation": {
+    "elevation-0": {
+      "$type": "shadow",
+      "$value": "none",
+      "$description": "No shadow \u2014 flat surface",
+      "$extensions": {
+        "usage-count": 1,
+        "bootstrap-default": false,
+        "css-var": "--shadow-none"
+      }
+    },
+    "elevation-1": {
+      "$type": "shadow",
+      "$value": "0px 0px 2px 0px rgba(0,0,0,0.5), 1px 1px 3px 0px rgba(0,0,0,0.4)",
+      "$description": "Subtle raise \u2014 buttons and interactive elements",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--shadow-sm"
+      }
+    },
+    "elevation-2": {
+      "$type": "shadow",
+      "$value": "0px 3px 6px 0px rgba(0,0,0,0.16), 0px 3px 6px 0px rgba(0,0,0,0.23)",
+      "$description": "Cards and panels \u2014 slightly elevated containers",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--shadow-md"
+      }
+    },
+    "elevation-3": {
+      "$type": "shadow",
+      "$value": "2px 0px 10px 0px rgba(0,0,0,0.25)",
+      "$description": "Dropdowns and popovers \u2014 floating elements",
+      "$extensions": {
+        "usage-count": 2,
+        "bootstrap-default": false,
+        "css-var": "--shadow-lg"
+      }
+    },
+    "elevation-4": {
+      "$type": "shadow",
+      "$value": "0px 4px 8px 0px rgba(0,0,0,0.2), 0px 6px 20px 0px rgba(0,0,0,0.19)",
+      "$description": "Modals and dialogs \u2014 prominent overlays",
+      "$extensions": {
+        "usage-count": 3,
+        "bootstrap-default": false,
+        "css-var": "--shadow-xl"
+      }
+    }
+  }
+}

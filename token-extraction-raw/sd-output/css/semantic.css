@@ -1,0 +1,47 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+/* Semantic design tokens — Tailwind CSS v4 @theme block */
+/* Tailwind generates utility classes from these automatically. */
+/* ShadCN component variants reference these via var(). */
+@theme {
+  --color-background: var(--color-gray-50);
+  --color-foreground: var(--color-gray-800);
+  --color-card: var(--color-gray-50);
+  --color-card-foreground: var(--color-gray-900);
+  --color-popover: var(--color-gray-50);
+  --color-popover-foreground: var(--color-gray-900);
+  --color-primary: var(--color-blue-400);
+  --color-primary-foreground: var(--color-gray-50);
+  --color-secondary: var(--color-gray-500);
+  --color-secondary-foreground: var(--color-gray-50);
+  --color-muted: var(--color-blue-50);
+  --color-muted-foreground: var(--color-gray-500);
+  --color-accent: var(--color-teal-600);
+  --color-accent-foreground: var(--color-gray-50);
+  --color-destructive: var(--color-red-500);
+  --color-destructive-foreground: var(--color-gray-50);
+  --color-border: var(--color-blue-100);
+  --color-input: var(--color-gray-200);
+  --color-ring: var(--color-blue-400);
+  --color-success: var(--color-green-600);
+  --color-success-foreground: var(--color-gray-50);
+  --color-warning: var(--color-orange-500);
+  --color-warning-foreground: var(--color-gray-900);
+  --color-info: var(--color-teal-600);
+  --color-info-foreground: var(--color-gray-50);
+  --spacing-space-inset-sm: var(--spacing-spacing-2);
+  --spacing-space-inset-md: var(--spacing-spacing-4);
+  --spacing-space-inset-lg: var(--spacing-spacing-6);
+  --spacing-space-stack-sm: var(--spacing-spacing-2);
+  --spacing-space-stack-md: var(--spacing-spacing-4);
+  --spacing-space-stack-lg: var(--spacing-spacing-6);
+  --spacing-space-inline-sm: var(--spacing-spacing-2);
+  --spacing-space-inline-md: var(--spacing-spacing-4);
+  --spacing-space-inline-lg: var(--spacing-spacing-6);
+  --elevation-raised: var(--elevation-elevation-2);
+  --radius-base: var(--radius-radius-md);
+  --radius-lg: var(--radius-radius-lg);
+  --radius-sm: var(--radius-radius-sm);
+}

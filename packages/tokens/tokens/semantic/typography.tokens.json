@@ -1,20 +1,28 @@
 {
-	"sem": {
-		"text": {
-			"size": {
-				"$type": "dimension",
-				"sm": { "$value": "{prim.text.xs}" },
-				"md": { "$value": "{prim.text.sm}" },
-				"lg": { "$value": "{prim.text.base}" }
+	"text": {
+		"size": {
+			"$type": "dimension",
+			"sm": { "$value": "{prim.text.xs}" },
+			"md": { "$value": "{prim.text.base}" },
+			"lg": { "$value": "{prim.text.lg}" }
+		},
+		"leading": {
+			"$type": "number",
+			"tight": { "$value": "{prim.leading.tight}" },
+			"normal": { "$value": "{prim.leading.normal}" }
+		}
+	},
+	"font": {
+		"weight": {
+			"strong": {
+				"$type": "fontWeight",
+				"$value": "{prim.font.weight.medium}"
 			}
 		},
-		"font": {
-			"weight": {
-				"strong": {
-					"$type": "fontWeight",
-					"$value": "{prim.font.weight.medium}"
-				}
-			}
+		"family": {
+			"$type": "fontFamily",
+			"sans": { "$value": "{prim.font.sans}" },
+			"mono": { "$value": "{prim.font.mono}" }
 		}
 	}
 }

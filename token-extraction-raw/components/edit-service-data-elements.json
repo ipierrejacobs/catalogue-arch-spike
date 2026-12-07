@@ -1,0 +1,31 @@
+{
+  "data-elements-form": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Form background (Bootstrap bg-white)",
+      "$extensions": {
+        "css-var": "--color-data-elements-form-background",
+        "usage-count": 9
+      }
+    },
+    "opacity": {
+      "$type": "number",
+      "$value": 1,
+      "$description": "Full-opacity state for active form (inline opacity:1)",
+      "$extensions": {
+        "css-var": "--data-elements-form-opacity",
+        "usage-count": 2
+      }
+    },
+    "spacing-reset": {
+      "$type": "dimension",
+      "$value": "{spacing.spacing-0}",
+      "$description": "Zero-margin reset applied to form sections (Bootstrap mb-0)",
+      "$extensions": {
+        "css-var": "--spacing-data-elements-form-spacing-reset",
+        "usage-count": 75
+      }
+    }
+  }
+}

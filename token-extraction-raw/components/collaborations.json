@@ -1,0 +1,40 @@
+{
+  "collaborations": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Panel surface background (Bootstrap bg-white)",
+      "$extensions": {
+        "css-var": "--color-collaborations-background",
+        "usage-count": 9
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": "{color.foreground}",
+      "$description": "Panel text colour (Bootstrap text-dark)",
+      "$extensions": {
+        "css-var": "--color-collaborations-foreground",
+        "usage-count": 10
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Panel internal padding (Bootstrap mt-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-collaborations-padding",
+        "usage-count": 156
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Panel border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--collaborations-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

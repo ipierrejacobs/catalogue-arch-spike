@@ -1,0 +1,31 @@
+{
+  "tab": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Tab panel background (Bootstrap bg-white)",
+      "$extensions": {
+        "css-var": "--color-tab-background",
+        "usage-count": 9
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Tab content padding (Bootstrap mt-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-tab-padding",
+        "usage-count": 156
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Tab panel border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--tab-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

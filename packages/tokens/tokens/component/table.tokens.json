@@ -3,45 +3,45 @@
 		"table": {
 			"bg": {
 				"$type": "color",
-				"$value": "{sem.color.bg.surface}"
+				"$value": "{card}"
 			},
 			"header": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.bg.subtle}" },
-				"fg": { "$value": "{sem.color.fg.secondary}" }
+				"bg": { "$value": "{muted}" },
+				"fg": { "$value": "{muted-foreground}" }
 			},
 			"row": {
 				"$type": "color",
-				"bg": { "$value": "{sem.color.bg.surface}" },
-				"hover-bg": { "$value": "{sem.color.bg.hover}" },
-				"selected-bg": { "$value": "{sem.color.bg.selected}" }
+				"bg": { "$value": "{card}" },
+				"hover-bg": { "$value": "{surface-hover}" },
+				"selected-bg": { "$value": "{surface-selected}" }
 			},
 			"border": {
 				"$type": "color",
-				"$value": "{sem.color.border.default}"
+				"$value": "{border}"
 			},
 			"radius": {
 				"$type": "dimension",
-				"$value": "{sem.radius.surface}"
+				"$value": "{radius.surface}"
 			},
 			"row-height": {
 				"$type": "dimension",
-				"$value": "{sem.density.row-height}"
+				"$value": "{density.row-height}"
 			},
 			"cell-px": {
 				"$type": "dimension",
-				"$value": "{sem.density.cell-px}"
+				"$value": "{density.cell-px}"
 			},
 			"cell-py": {
 				"$type": "dimension",
-				"$value": "{sem.density.cell-py}"
+				"$value": "{density.cell-py}"
 			},
 			"cell": {
 				"$type": "color",
-				"edit-ring": { "$value": "{sem.color.border.focus}" },
-				"saving-bg": { "$value": "{sem.color.accent.subtle}" },
-				"error-bg": { "$value": "{sem.color.danger.subtle}" },
-				"error-ring": { "$value": "{sem.color.danger.default}" }
+				"edit-ring": { "$value": "{ring}" },
+				"saving-bg": { "$value": "{primary-subtle}" },
+				"error-bg": { "$value": "{destructive-subtle}" },
+				"error-ring": { "$value": "{destructive}" }
 			}
 		}
 	}

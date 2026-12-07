@@ -35,11 +35,12 @@ describe("Stage 0 — Four-layer workspace scaffold, token tiers, and lint guard
 		// Phase 3 seam comment
 		expect(css).toContain("SEAM (Phase 3):");
 
-		// Three token tiers
-		expect(css).toContain("--prim-color-blue-600");
-		expect(css).toContain("--sem-color-accent-default: var(--prim-color-blue-600)");
-		expect(css).toContain("--cmp-button-primary-bg: var(--sem-color-accent-default)");
-		expect(css).toContain("--cmp-table-row-height: var(--sem-density-row-height)");
+		// Three token tiers (rationalised shadcn semantic layer + stable --cmp-* bricks)
+		expect(css).toContain("--prim-color-blue-400");
+		expect(css).toContain("--primary: var(--prim-color-blue-400)");
+		expect(css).toContain("--cmp-button-primary-bg: var(--primary)");
+		expect(css).toContain("--cmp-table-row-height: var(--density-row-height)");
+		expect(css).toContain("--cmp-table-cell-error-bg: var(--destructive-subtle)");
 
 		// Theme & density CSS-variable swaps (zero React context)
 		expect(css).toContain('[data-theme="dark"]');
@@ -48,6 +49,7 @@ describe("Stage 0 — Four-layer workspace scaffold, token tiers, and lint guard
 
 		// Tailwind v4 @theme inline mapping
 		expect(css).toContain("@theme inline");
+		expect(css).toContain("--color-primary: var(--primary)");
 		expect(css).toContain("--color-btn-primary: var(--cmp-button-primary-bg)");
 		expect(css).toContain("--color-table-bg: var(--cmp-table-bg)");
 	});

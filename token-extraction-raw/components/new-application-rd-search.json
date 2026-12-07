@@ -1,0 +1,40 @@
+{
+  "search-form": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Search form background (Bootstrap bg-white)",
+      "$extensions": {
+        "css-var": "--color-search-form-background",
+        "usage-count": 9
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Search form field padding (Bootstrap mt-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-search-form-padding",
+        "usage-count": 156
+      }
+    },
+    "spacing-compact": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-sm}",
+      "$description": "Compact spacing between form elements (Bootstrap mt-2 context)",
+      "$extensions": {
+        "css-var": "--spacing-search-form-spacing-compact",
+        "usage-count": 150
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Search input border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--search-form-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

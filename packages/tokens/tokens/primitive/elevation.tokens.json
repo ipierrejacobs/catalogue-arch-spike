@@ -1,0 +1,27 @@
+{
+	"prim": {
+		"elevation": {
+			"$type": "shadow",
+			"0": {
+				"$value": "none",
+				"$description": "No shadow — flat surface"
+			},
+			"1": {
+				"$value": "0px 0px 2px 0px rgba(0,0,0,0.5), 1px 1px 3px 0px rgba(0,0,0,0.4)",
+				"$description": "Subtle raise — buttons and interactive elements (absorbs black-alpha 50/40)"
+			},
+			"2": {
+				"$value": "0px 3px 6px 0px rgba(0,0,0,0.16), 0px 3px 6px 0px rgba(0,0,0,0.23)",
+				"$description": "Cards and panels — slightly elevated containers (absorbs black-alpha 16/23)"
+			},
+			"3": {
+				"$value": "2px 0px 10px 0px rgba(0,0,0,0.25)",
+				"$description": "Dropdowns and popovers — floating elements (absorbs black-alpha 25)"
+			},
+			"4": {
+				"$value": "0px 4px 8px 0px rgba(0,0,0,0.2), 0px 6px 20px 0px rgba(0,0,0,0.19)",
+				"$description": "Modals and dialogs — prominent overlays (absorbs black-alpha 20/19)"
+			}
+		}
+	}
+}

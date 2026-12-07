@@ -1,0 +1,40 @@
+{
+  "policy-table": {
+    "opacity": {
+      "$type": "number",
+      "$value": 1,
+      "$description": "Full-opacity state for active table rows (inline opacity:1)",
+      "$extensions": {
+        "css-var": "--policy-table-opacity",
+        "usage-count": 2
+      }
+    },
+    "spacing-top": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Table top spacing (Bootstrap mt-3)",
+      "$extensions": {
+        "css-var": "--spacing-policy-table-spacing-top",
+        "usage-count": 156
+      }
+    },
+    "spacing-bottom": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-lg}",
+      "$description": "Table bottom spacing (Bootstrap mb-4)",
+      "$extensions": {
+        "css-var": "--spacing-policy-table-spacing-bottom",
+        "usage-count": 112
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "Table container border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--policy-table-radius",
+        "usage-count": 16
+      }
+    }
+  }
+}

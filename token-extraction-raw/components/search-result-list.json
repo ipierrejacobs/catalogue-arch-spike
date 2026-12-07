@@ -1,0 +1,40 @@
+{
+  "search-result-list": {
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{elevation.elevation-2}",
+      "$description": "List container elevation shadow (Bootstrap shadow)",
+      "$extensions": {
+        "css-var": "--search-result-list-shadow",
+        "usage-count": 5
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-md}",
+      "$description": "List container border radius (Bootstrap rounded)",
+      "$extensions": {
+        "css-var": "--search-result-list-radius",
+        "usage-count": 16
+      }
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-md}",
+      "$description": "Container padding (Bootstrap mt-3 context)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-list-padding",
+        "usage-count": 156
+      }
+    },
+    "spacing-gap": {
+      "$type": "dimension",
+      "$value": "{spacing.space-inset-sm}",
+      "$description": "Gap between list items (Bootstrap mt-2 context)",
+      "$extensions": {
+        "css-var": "--spacing-search-result-list-spacing-gap",
+        "usage-count": 150
+      }
+    }
+  }
+}

@@ -2,14 +2,46 @@
 	"prim": {
 		"space": {
 			"$type": "dimension",
-			"1": { "$value": "0.25rem" },
-			"1-5": { "$value": "0.375rem" },
-			"2": { "$value": "0.5rem" },
-			"2-5": { "$value": "0.625rem" },
-			"3": { "$value": "0.75rem" },
-			"4": { "$value": "1rem" },
-			"5": { "$value": "1.25rem" },
-			"6": { "$value": "1.5rem" }
+			"0": {
+				"$value": "0",
+				"$description": "Zero spacing — no margin or padding (usage-count: 75)"
+			},
+			"1": {
+				"$value": "0.25rem",
+				"$description": "Spacing step 1 — 4px (usage-count: 99)"
+			},
+			"2": {
+				"$value": "0.5rem",
+				"$description": "Spacing step 2 — 8px (usage-count: 150)"
+			},
+			"2-5": {
+				"$value": "0.625rem",
+				"$description": "Carried from Stage 0 for button sm inset padding"
+			},
+			"3": {
+				"$value": "0.75rem",
+				"$description": "Spacing step 3 — 12px (usage-count: 1)"
+			},
+			"4": {
+				"$value": "1rem",
+				"$description": "Spacing step 4 — 16px (usage-count: 156)"
+			},
+			"6": {
+				"$value": "1.5rem",
+				"$description": "Spacing step 6 — 24px (usage-count: 112)"
+			},
+			"8": {
+				"$value": "2rem",
+				"$description": "Spacing step 8 — 32px (usage-count: 1)"
+			},
+			"12": {
+				"$value": "3rem",
+				"$description": "Spacing step 12 — 48px (usage-count: 71)"
+			},
+			"16": {
+				"$value": "4rem",
+				"$description": "Spacing step 16 — 64px (usage-count: 1)"
+			}
 		}
 	}
 }

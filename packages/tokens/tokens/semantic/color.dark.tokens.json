@@ -1,31 +1,200 @@
 {
-	"sem": {
-		"color": {
-			"$type": "color",
-			"bg": {
-				"canvas": { "$value": "{prim.color.slate.950}" },
-				"surface": { "$value": "{prim.color.slate.900}" },
-				"subtle": { "$value": "{prim.color.slate.800}" },
-				"hover": { "$value": "{prim.color.slate.800}" },
-				"selected": { "$value": "{prim.color.blue.800}" }
-			},
-			"fg": {
-				"primary": { "$value": "{prim.color.slate.50}" },
-				"secondary": { "$value": "{prim.color.slate.300}" },
-				"muted": { "$value": "{prim.color.slate.400}" },
-				"on-accent": { "$value": "{prim.color.slate.0}" }
-			},
-			"accent": {
-				"default": { "$value": "{prim.color.blue.500}" },
-				"hover": { "$value": "{prim.color.blue.600}" },
-				"active": { "$value": "{prim.color.blue.700}" },
-				"subtle": { "$value": "{prim.color.slate.800}" }
-			},
-			"border": {
-				"default": { "$value": "{prim.color.slate.800}" },
-				"strong": { "$value": "{prim.color.slate.700}" },
-				"focus": { "$value": "{prim.color.blue.500}" }
-			}
-		}
+	"background": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode canvas background (uses INVENTED prim.color.gray.950 = #121212, avoiding pure #000)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.100}",
+		"$description": "Dark mode primary text on canvas (15.29:1 AAA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"card": {
+		"$type": "color",
+		"$value": "{prim.color.gray.800}",
+		"$description": "Dark mode card surface (#202020)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"card-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Dark mode text on card surface (16.29:1 AAA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"popover": {
+		"$type": "color",
+		"$value": "{prim.color.gray.750}",
+		"$description": "Dark mode elevated popover/dropdown surface (uses INVENTED prim.color.gray.750 = #2c2c2c)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"popover-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.white}",
+		"$description": "Dark mode text on popover surface (13.97:1 AAA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"primary": {
+		"$type": "color",
+		"$value": "{prim.color.blue.300}",
+		"$description": "Dark mode primary action colour (6.09:1 AA against #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"primary-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode text on primary surfaces (uses INVENTED prim.color.gray.950 = #121212, 6.09:1 AA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"primary-hover": {
+		"$type": "color",
+		"$value": "{prim.color.blue.200}",
+		"$description": "Dark mode primary hover background (12.2:1 AAA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"primary-active": {
+		"$type": "color",
+		"$value": "{prim.color.blue.500}",
+		"$description": "Dark mode primary active background (5.1:1 AA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"primary-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.blue.800}",
+		"$description": "Dark mode subtle primary tint (#02123d)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"secondary": {
+		"$type": "color",
+		"$value": "{prim.color.gray.750}",
+		"$description": "Dark mode secondary surface (uses INVENTED prim.color.gray.750 = #2c2c2c)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"secondary-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.100}",
+		"$description": "Dark mode text on secondary surfaces (11.40:1 AAA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"muted": {
+		"$type": "color",
+		"$value": "{prim.color.gray.750}",
+		"$description": "Dark mode muted/subdued surface (uses INVENTED prim.color.gray.750 = #2c2c2c)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"muted-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.400}",
+		"$description": "Dark mode muted text (6.18:1 on canvas, 5.37:1 on card, 4.60:1 on muted AA)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"accent": {
+		"$type": "color",
+		"$value": "{prim.color.teal.500}",
+		"$description": "Dark mode accent colour (7.53:1 AAA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"accent-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode text on accent surfaces (uses INVENTED prim.color.gray.950 = #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"destructive-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.red.700}",
+		"$description": "Dark mode subtle destructive/error surface (8.99:1 AAA with #e8e8e8)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"border": {
+		"$type": "color",
+		"$value": "{prim.color.gray.750}",
+		"$description": "Dark mode default border (uses INVENTED prim.color.gray.750 = #2c2c2c)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"border-strong": {
+		"$type": "color",
+		"$value": "{prim.color.gray.700}",
+		"$description": "Dark mode strong border (#4f4f4f)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"input": {
+		"$type": "color",
+		"$value": "{prim.color.gray.700}",
+		"$description": "Dark mode form input border (#4f4f4f)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"ring": {
+		"$type": "color",
+		"$value": "{prim.color.blue.300}",
+		"$description": "Dark mode focus ring colour (#638efe)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"success": {
+		"$type": "color",
+		"$value": "{prim.color.green.500}",
+		"$description": "Dark mode success colour (8.92:1 AAA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"success-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode text on success surfaces (uses INVENTED prim.color.gray.950 = #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"success-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.green.800}",
+		"$description": "Dark mode subtle success surface (#155724)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"warning": {
+		"$type": "color",
+		"$value": "{prim.color.orange.400}",
+		"$description": "Dark mode warning colour (9.64:1 AAA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"warning-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode text on warning surfaces (uses INVENTED prim.color.gray.950 = #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"warning-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.orange.700}",
+		"$description": "Dark mode subtle warning surface (#856404)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"info": {
+		"$type": "color",
+		"$value": "{prim.color.teal.500}",
+		"$description": "Dark mode info colour (7.53:1 AAA with #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"info-foreground": {
+		"$type": "color",
+		"$value": "{prim.color.gray.950}",
+		"$description": "Dark mode text on info surfaces (uses INVENTED prim.color.gray.950 = #121212)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"info-subtle": {
+		"$type": "color",
+		"$value": "{prim.color.teal.800}",
+		"$description": "Dark mode subtle info surface (#0c5460)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"surface-hover": {
+		"$type": "color",
+		"$value": "{prim.color.gray.725}",
+		"$description": "Dark mode interactive hover surface (uses INVENTED prim.color.gray.725 = #363636, one step lighter than #2c2c2c muted; 9.86:1 AAA for soft/secondary/row fg, 3.98:1 for ghost muted-fg)",
+		"$extensions": { "invented-for-mode": "dark" }
+	},
+	"surface-selected": {
+		"$type": "color",
+		"$value": "{prim.color.blue.800}",
+		"$description": "Dark mode selected surface (#02123d, 14.82:1 AAA with #e8e8e8)",
+		"$extensions": { "invented-for-mode": "dark" }
 	}
 }

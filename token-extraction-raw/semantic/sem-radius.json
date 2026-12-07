@@ -1,0 +1,17 @@
+{
+  "radius-base": {
+    "$type": "dimension",
+    "$value": "{radius.radius-md}",
+    "$description": "Base border radius (0.25rem). Resolves bootstrap-rounded."
+  },
+  "radius-lg": {
+    "$type": "dimension",
+    "$value": "{radius.radius-lg}",
+    "$description": "Large border radius (0.3rem). Resolves bootstrap-rounded-lg."
+  },
+  "radius-sm": {
+    "$type": "dimension",
+    "$value": "{radius.radius-sm}",
+    "$description": "Small border radius (0.2rem). Resolves bootstrap-rounded-sm."
+  }
+}
