@@ -92,11 +92,16 @@ const REQUIRED_D1_SHADCN_ROLES = [
 ];
 
 const HEX_COLOR_RE =
-	/(?<![a-zA-Z0-9_-])#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})\b/;
+	/(?<![a-zA-Z0-9_-])#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})\b/g;
 const CSS_COLOR_FN_RE =
-	/\b(?:rgb|rgba|hsl|hsla|oklch|oklab|lab|lch|hwb|color-mix)\s*\(/i;
+	/\b(?:rgb|rgba|hsl|hsla|oklch|oklab|lab|lch|hwb|color-mix)\s*\(/gi;
+const CSS_TRANSFORM_FN_RE =
+	/\b(?:translate(?:3d|X|Y|Z)?|scale(?:3d|X|Y|Z)?|rotate(?:3d|X|Y|Z)?|skew(?:X|Y)?|matrix(?:3d)?|perspective)\([^()]*\)/gi;
+const TW_TRANSFORM_ARBITRARY_RE =
+	/(?:^|[\s"'`])(?:-?(?:translate|rotate|skew|scale)(?:-[xyz])?)-\[[^\]]+\]/gi;
+// Design-scale units only (viewport vw/vh/etc. and % are exempt)
 const CSS_DIMENSION_RE =
-	/(?<![a-zA-Z0-9_$-])\d+(?:\.\d+)?(?:px|rem|em|vh|vw|vmin|vmax|ch|ex|pt)\b/;
+	/(?<![a-zA-Z0-9_$-])(\d+(?:\.\d+)?)(px|rem|em|ch|ex|pt|cm|mm|in|pc)\b/g;
 
 function isPlainObject(value) {
 	return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -773,20 +778,25 @@ function validateTierPurity({ allTokens, defaultTokensByPath, uiCoreSrcDir }) {
 
 		lines.forEach((line, idx) => {
 			const lineNo = idx + 1;
-			const hexMatch = HEX_COLOR_RE.exec(line);
-			if (hexMatch) {
+			for (const hexMatch of line.matchAll(HEX_COLOR_RE)) {
 				errors.push(
 					`${relToRepo}:${lineNo}: raw hex colour literal "${hexMatch[0]}" forbidden in packages/ui-core/src`,
 				);
 			}
-			const colorFnMatch = CSS_COLOR_FN_RE.exec(line);
-			if (colorFnMatch) {
+			for (const colorFnMatch of line.matchAll(CSS_COLOR_FN_RE)) {
 				errors.push(
 					`${relToRepo}:${lineNo}: raw CSS colour function "${colorFnMatch[0]}" forbidden in packages/ui-core/src`,
 				);
 			}
-			const dimMatch = CSS_DIMENSION_RE.exec(line);
-			if (dimMatch) {
+			const dimensionLine = line
+				.replace(CSS_TRANSFORM_FN_RE, " ")
+				.replace(TW_TRANSFORM_ARBITRARY_RE, " ");
+			for (const dimMatch of dimensionLine.matchAll(CSS_DIMENSION_RE)) {
+				const numVal = Number(dimMatch[1]);
+				const unit = dimMatch[2];
+				if (numVal === 0 || (unit === "px" && numVal === 1)) {
+					continue;
+				}
 				errors.push(
 					`${relToRepo}:${lineNo}: raw dimension literal "${dimMatch[0]}" forbidden in packages/ui-core/src`,
 				);

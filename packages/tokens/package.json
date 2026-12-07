@@ -5,6 +5,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "node style-dictionary.config.mjs",
+		"drift": "node scripts/check-drift.mjs",
 		"validate": "node scripts/validate-tokens.mjs"
 	},
 	"exports": {

@@ -56,10 +56,14 @@ depends = ["lint", "typecheck", "test"]
 description = "Build DTCG 2025.10 tokens via Style Dictionary v5 into packages/tokens/src/tokens.css"
 run = "pnpm tokens:build"
 
+[tasks."tokens:drift"]
+description = "Rebuild tokens from DTCG source and fail if committed generated outputs differ"
+run = "pnpm tokens:drift"
+
 [tasks."tokens:validate"]
 description = "Validate DTCG schema, alias resolution, tier purity, outputReferences chain, and D1 naming"
 run = "pnpm tokens:validate"
 
 [tasks."ci:tokens"]
 description = "Run the full token pipeline CI gate locally or in CI"
-run = "mise run tokens:build && mise run tokens:validate && mise run verify"
+run = "mise run tokens:build && mise run tokens:drift && mise run tokens:validate && mise run verify"

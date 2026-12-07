@@ -29,5 +29,6 @@ jobs:
           runCmd: |
             set -euo pipefail
             mise run tokens:build
+            mise run tokens:drift
             mise run tokens:validate
             mise run verify
