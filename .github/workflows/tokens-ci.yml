@@ -1,0 +1,33 @@
+name: Token Pipeline CI
+
+on:
+  pull_request:
+  push:
+    paths:
+      - "packages/tokens/**"
+      - "packages/ui-core/**"
+      - "mise.toml"
+      - ".devcontainer/**"
+      - ".github/workflows/tokens-ci.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: tokens-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  token-pipeline:
+    name: Build, validate, and verify tokens (devcontainer + mise)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run token pipeline and verify inside devcontainer
+        uses: devcontainers/ci@v0.3
+        with:
+          runCmd: |
+            set -euo pipefail
+            mise run tokens:build
+            mise run tokens:validate
+            mise run verify
