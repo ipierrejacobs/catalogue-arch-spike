@@ -16,7 +16,9 @@
 		"check": "biome check",
 		"e2e": "playwright test",
 		"test": "vitest run",
-		"tokens:build": "pnpm --filter @platform/tokens build"
+		"tokens:build": "pnpm --filter @platform/tokens build",
+		"tokens:drift": "pnpm --filter @platform/tokens drift",
+		"tokens:validate": "pnpm --filter @platform/tokens validate"
 	},
 	"dependencies": {
 		"@base-ui/react": "1.9.0",

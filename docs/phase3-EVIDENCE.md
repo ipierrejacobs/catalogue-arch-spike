@@ -16,7 +16,7 @@ Status: ☐ in progress.
 Dep / tool	Pinned version (exact)	Notes
 style-dictionary	`5.8.0` (exact pin in `packages/tokens/package.json`)	v5, ≥ 5.3.0. Verified on installed `5.8.0`: `outputReferences: true` + `css/variables` + custom `tailwind/theme-inline` format ☑
 DTCG revision authored to	2025.10 (stable)	NOT the newer non-production Format Module draft
-DTCG validator	___	schema conformance in tokens:validate
+DTCG validator	`packages/tokens/scripts/validate-tokens.mjs` (Node 24 ESM)	Zero-dep DTCG 2025.10 + alias/cycle + tier-purity + `outputReferences` + D1 shadcn naming validator (`mise run tokens:validate`)
 Figma Dev Mode MCP	local 127.0.0.1:3845 / remote mcp.figma.com (circle one)	Dev/Full seat present? ☐ · open beta
 Tailwind	`4.1.18`	v4 `@theme inline` (matches existing `package.json` pin)
 
@@ -27,7 +27,7 @@ SD feature-verification result (§0.4 honesty item): Verified directly on `style
 1	Seed replaced, output equivalent	generated CSS/Tailwind diffed against the Phase 2 hand-authored seed → empty/explained; Button + DataTable render byte-identically	☑ (`§3.1 Proof (a)` + `packages/tokens/src/__tests__/stage0-tokens.test.ts`)
 2	Alias chain + zero-re-render theming	emitted CSS keeps semantic refs as var() (outputReferences held); one-line semantic swap re-themes both components, zero component edits	☑ (`§3.1 Proofs (b) & (c)` + `packages/tokens/src/__tests__/stage0-tokens.test.ts`)
 3	Figma is the source	tokens extracted via get_variable_defs → DTCG; round-trip reproduces Stage 0 build; labeled offline fixture exists	☐
-4	Pipeline in CI (Leg 1 sub-gate)	tokens:extract/build/validate in CI on the fixture; drift guard bites (hand-edit generated → red → green); broken-alias bites	☐
+4	Pipeline in CI (Leg 1 sub-gate)	tokens:build/drift/validate + verify in CI (D2: code-is-source); drift guard bites (hand-edit generated → red → green); broken-alias + tier/naming bite	☑ (`§3.3` + `.github/workflows/tokens-ci.yml` + `mise run ci:tokens`)
 5	AI flow → system-compliant component	one frame → prototype → conformed Tier-2 component passes tier/ports lint + verify; no raw values; our primitive + render/useRender	☐
 6	Path is repeatable	PIPELINE.md + system-rules artifact + scaffold/codemod; a second person can run it on a different frame	☐
 §3 — DX / architecture notes (narrative, per stage)
@@ -169,9 +169,33 @@ Round-trip to Stage 0 output — empty diff? Fixture real or seat-less stand-in?
 
 Stage 2 — The pipeline in CI (Leg 1 sub-gate).
 
-The four tokens:validate guards (schema / no unresolved aliases / no raw values in @platform/ui / alias chain intact): ___
-The drift guard — did it bite cleanly (red-then-green)? ___
-Pull-from-Figma PR job (if built): ___
+- **The `tokens:validate` guards (`dtcg-schema`, `no-unresolved-aliases`, `tier-purity`, `alias-chain-intact`, `naming-d1-shadcn`):** Implemented in `packages/tokens/scripts/validate-tokens.mjs` and wired as `mise run tokens:validate`. Validates all 258 DTCG 2025.10 entries across 16 `.tokens.json` files (`$value`/`$type`, allowed `$`-keys, literal shapes), resolves all `{alias}` references + cycles + `TAILWIND_THEME_MAP` + mode overrides, enforces strict 3-tier purity (`semantic -> primitive` only, `component -> semantic` only, 0 `component->primitive` shortcuts) and 0 raw hex/colour-function/design-scale dimension literals in `packages/ui-core/src` (exempting `0`, `1px` hairlines, `%`, `vw`/`vh`, and CSS/Tailwind transform values), verifies `outputReferences` `var()` chains in `packages/tokens/src/tokens.css` across all 4 modes (`light`, `dark`, `compact`, `comfortable`), and enforces D1 shadcn semantic names with 0 legacy `--sem-*` vars outside docs/tests.
+- **The drift guard — did it bite cleanly (red-then-green)?** Yes — `mise run tokens:drift` (`packages/tokens/scripts/check-drift.mjs`) rebuilds via `mise run tokens:build` and checks pre/post snapshots, `git diff --exit-code -- packages/tokens/src/tokens.css`, and unstaged/untracked `git status --porcelain`. Hand-editing `packages/tokens/src/tokens.css` failed red at `tokens:drift` (naming `packages/tokens/src/tokens.css` and printing the diff) and returned green on revert (`§3.3` Bite-Demo 2).
+- **Pull-from-Figma PR job (if built):** Not built per **Decision D2** (`docs/phase3-token-adoption-decisions.md` §3 — code-is-source, no Figma pull/extract/fixture in CI). CI runs `mise run tokens:build && mise run tokens:drift && mise run tokens:validate && mise run verify` inside `.devcontainer/devcontainer.json` via `.github/workflows/tokens-ci.yml` (`mise run ci:tokens`).
+
+§3.3 — Stage 2 / Leg 1 Sub-Gate: CI Pipeline & Four Bite-Demo Proofs
+
+- **Pre-step confirmation:** `packages/tokens/style-dictionary.config.mjs` writes only `packages/tokens/src/tokens.css` (`OUTPUT_CSS_PATH`, which embeds the Tailwind v4 `@theme inline` block), matching `GENERATED_TOKEN_PATHS = ["packages/tokens/src/tokens.css"]` in `packages/tokens/scripts/check-drift.mjs`. Refined `check-drift.mjs` `git status --porcelain` check to allow cleanly staged regenerated pairs while catching unstaged edits, untracked outputs, and `git diff` against staged/committed `tokens.css`.
+- **Bite-Demo 1 — Passing Token-Change (Happy Path):**
+  - Temporarily edited `packages/tokens/tokens/semantic/color.light.tokens.json` (`info.$value`: `"{prim.color.teal.600}"` → `"{prim.color.teal.700}"`), ran `mise run tokens:build` (1-line CSS diff `--info: var(--prim-color-teal-600)` → `var(--prim-color-teal-700)`), staged both source + `packages/tokens/src/tokens.css`, and ran `mise run ci:tokens` inside the devcontainer → **GREEN** (exit `0`: `tokens:build`, `tokens:drift`, `tokens:validate` [258 tokens], `verify` [85 files linted, `tsc`, 8 Vitest files / 44 tests]). Reverted both files cleanly.
+- **Bite-Demo 2 — Drift Guard Bites (RED → GREEN):**
+  - **RED:** Hand-edited `packages/tokens/src/tokens.css` directly (`--prim-color-blue-400: #366bf1;` → `#ff00ff;`) and staged it without touching DTCG source; ran `mise run ci:tokens` → exited `1` at `tokens:drift`:
+    - `[FAIL] tokens:drift: committed generated token output does not match a fresh build from DTCG source.`
+    - `Drifted file(s): packages/tokens/src/tokens.css` (+ unified diff `- --prim-color-blue-400: #ff00ff;` / `+ --prim-color-blue-400: #366bf1;`, instructing `Run "mise run tokens:build" and commit the updated generated file(s).`).
+  - **GREEN:** Reverted `packages/tokens/src/tokens.css`; `mise run ci:tokens` → exited `0`.
+- **Bite-Demo 3 — Broken-Alias Bites (RED → GREEN):**
+  - **RED:** Pointed `info.$value` in `packages/tokens/tokens/semantic/color.light.tokens.json` at `"{prim.color.does-not-exist}"`.
+    - `mise run ci:tokens` → exited `1` at `tokens:build` (`Error: Reference Errors: Some token references (1) could not be found.`).
+    - Direct `mise run tokens:validate` → exited `1` at `[FAIL] no-unresolved-aliases: No unresolved aliases or cycles (1 error(s))` — `packages/tokens/tokens/semantic/color.light.tokens.json (info): unresolved alias "{prim.color.does-not-exist}"`.
+  - **GREEN:** Reverted `color.light.tokens.json`; `mise run ci:tokens` → exited `0`.
+- **Bite-Demo 4 — Tier Purity + D1 Naming Bites (RED → GREEN each):**
+  - **4a Tier Purity (RED):** Changed `cmp.button.primary.bg` in `packages/tokens/tokens/component/button.tokens.json` from `"{primary}"` to `"{prim.color.blue.400}"`, ran `mise run tokens:build`, staged both; `mise run ci:tokens` passed `tokens:build` + `tokens:drift` and exited `1` at `tokens:validate`:
+    - `[FAIL] tier-purity: Tier purity (no shortcuts, no raw literals in ui-core) (1 error(s))` — `packages/tokens/tokens/component/button.tokens.json (cmp.button.primary.bg): component->primitive shortcut "{prim.color.blue.400}" is forbidden; component tokens must resolve to semantic only`
+    - `[FAIL] alias-chain-intact: ...` — `tokens.css component "--cmp-button-primary-bg: var(--prim-color-blue-400)" must reference a shadcn semantic var, not "--prim-color-blue-400"`
+  - **4a GREEN:** Reverted both files; `mise run ci:tokens` → exited `0`.
+  - **4b Naming (RED):** Added stray `--sem-legacy-accent` inside `packages/ui-core/src/button/button.styles.ts`; `mise run ci:tokens` passed `tokens:build` + `tokens:drift` and exited `1` at `tokens:validate`:
+    - `[FAIL] naming-d1-shadcn: D1 shadcn naming & zero legacy --sem-* vars (1 error(s))` — `packages/ui-core/src/button/button.styles.ts: contains legacy "--sem-*" variable outside docs/tests`
+  - **4b GREEN:** Reverted `button.styles.ts`; `mise run ci:tokens` → exited `0`.
 
 Stage 3 — Design frame → system-compliant component (the gate).
 
@@ -192,7 +216,7 @@ Phase 3 · Stage 2	Parked primitives: `purple-500` (`#b538b2`, usage=7) and `pur
 Phase 3 · Stage 2	Invented dark + density mode values: `prim.color.gray.950` (`#121212`), `prim.color.gray.750` (`#2c2c2c`), `prim.color.gray.725` (`#363636`), 33 dark-mode overrides, and 9 density-mode tokens	Extraction is light-only (`color.light`) with no dark or density modes; Stage 0 starter density tokens preserved across modes; `gray.725` added in Stage 4 so dark hover differs from `#2c2c2c` muted	Flagged in `$extensions.invented-for-mode` for human review at Checkpoint 2 / Stage 4 gate
 Phase 3 · Stage 4	SD `5.8.0` built-in `time/seconds` transform converts `$type: "duration"` `"100ms"` → `"0.1s"` in CSS output	DTCG `duration` uses `time/seconds` in SD `5.8.0` (differing from extraction's SD `5.4.0` snapshot)	Valid CSS `transition-duration`; recorded in `§3.2` for Stage 1 Figma mirror awareness
 §6 — Gate artifact checklist (Stage 3 close)
-[ ] Token pipeline live in CI (Stage 2) — extract/build/validate + biting drift guard
+[x] Token pipeline live in CI (Stage 2) — build/drift/validate + biting drift guard (D2: code-is-source)
 [ ] Seed replaced; output byte-equivalent to the Phase 2 hand-authored tokens
 [ ] Alias chain + zero-re-render theming demonstrated
 [ ] Figma is the upstream source (fixture + round-trip)
