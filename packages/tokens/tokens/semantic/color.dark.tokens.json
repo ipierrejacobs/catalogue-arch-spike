@@ -187,8 +187,8 @@
 	},
 	"surface-hover": {
 		"$type": "color",
-		"$value": "{prim.color.gray.750}",
-		"$description": "Dark mode interactive hover surface (uses INVENTED prim.color.gray.750 = #2c2c2c)",
+		"$value": "{prim.color.gray.725}",
+		"$description": "Dark mode interactive hover surface (uses INVENTED prim.color.gray.725 = #363636, one step lighter than #2c2c2c muted; 9.86:1 AAA for soft/secondary/row fg, 3.98:1 for ghost muted-fg)",
 		"$extensions": { "invented-for-mode": "dark" }
 	},
 	"surface-selected": {

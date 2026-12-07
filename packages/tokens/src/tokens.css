@@ -4,209 +4,358 @@
 /* TIER 1 — PRIMITIVE TOKENS (raw scales) */
 
 :root {
-	--prim-color-slate-0: #ffffff;
-	--prim-color-slate-50: #f8fafc;
-	--prim-color-slate-100: #f1f5f9;
-	--prim-color-slate-200: #e2e8f0;
-	--prim-color-slate-300: #cbd5e1;
-	--prim-color-slate-400: #94a3b8;
-	--prim-color-slate-500: #64748b;
-	--prim-color-slate-600: #475569;
-	--prim-color-slate-700: #334155;
-	--prim-color-slate-800: #1e293b;
-	--prim-color-slate-900: #0f172a;
-	--prim-color-slate-950: #020617;
-	--prim-color-blue-50: #eff6ff;
-	--prim-color-blue-100: #dbeafe;
-	--prim-color-blue-500: #3b82f6;
-	--prim-color-blue-600: #2563eb;
-	--prim-color-blue-700: #1d4ed8;
-	--prim-color-blue-800: #1e40af;
-	--prim-color-emerald-50: #ecfdf5;
-	--prim-color-emerald-600: #059669;
-	--prim-color-amber-50: #fffbeb;
-	--prim-color-amber-600: #d97706;
-	--prim-color-red-50: #fef2f2;
-	--prim-color-red-100: #fee2e2;
-	--prim-color-red-600: #dc2626;
-	--prim-color-red-700: #b91c1c;
-	--prim-color-transparent: transparent; /** Added in Stage 0 so sem.color.bg.transparent aliases a primitive rather than using a raw keyword in component tier. */
-	--prim-font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
-	--prim-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-	--prim-font-weight-normal: 400;
-	--prim-font-weight-medium: 500;
-	--prim-font-weight-semibold: 600;
-	--prim-text-xs: 0.75rem;
-	--prim-text-sm: 0.875rem;
-	--prim-text-base: 1rem;
-	--prim-radius-sm: 0.25rem;
-	--prim-radius-md: 0.375rem;
-	--prim-radius-lg: 0.5rem;
+	--prim-color-white: #ffffff; /** Pure white (relabelled from extracted gray-50; usage-count: 328) */
+	--prim-color-black: #000000; /** Pure black (relabelled from extracted gray-900; usage-count: 20) */
+	--prim-color-transparent: transparent; /** Transparent keyword carried from Stage 0; absorbs gray-900-alpha-0 and gray-500-alpha-0 */
+	--prim-color-gray-100: #e8e8e8; /** Gray scale step 100 (usage-count: 54) */
+	--prim-color-gray-200: #cccccc; /** Gray scale step 200 (usage-count: 148) */
+	--prim-color-gray-300: #adb5bd; /** Gray scale step 300 (usage-count: 6) */
+	--prim-color-gray-400: #949494; /** Gray scale step 400 (usage-count: 43) */
+	--prim-color-gray-500: #6c757d; /** Gray scale step 500 (usage-count: 39) */
+	--prim-color-gray-600: #545b62; /** Gray scale step 600 (usage-count: 5) */
+	--prim-color-gray-700: #4f4f4f; /** Gray scale step 700 (usage-count: 46) */
+	--prim-color-gray-725: #363636; /** INVENTED for dark mode — interactive hover surface, one step lighter than gray.750 muted (L=21.2%) */
+	--prim-color-gray-750: #2c2c2c; /** INVENTED for dark mode — elevated surface / popover / muted / subtle / hover / default border (L=17.3%) */
+	--prim-color-gray-800: #202020; /** Gray scale step 800 (usage-count: 88) */
+	--prim-color-gray-950: #121212; /** INVENTED for dark mode — canvas background, avoiding pure #000 (L=7.1%) */
+	--prim-color-blue-50: #eff6ff; /** Blue scale step 50 (usage-count: 18) */
+	--prim-color-blue-100: #dbeafe; /** Blue scale step 100 (usage-count: 28) */
+	--prim-color-blue-200: #b2d7ff; /** Blue scale step 200 (usage-count: 5) */
+	--prim-color-blue-300: #638efe; /** Blue scale step 300 (usage-count: 45) */
+	--prim-color-blue-400: #366bf1; /** Blue scale step 400 (usage-count: 97) */
+	--prim-color-blue-500: #3b82f6; /** Blue scale step 500 (usage-count: 45) */
+	--prim-color-blue-600: #2563eb; /** Blue scale step 600 (usage-count: 5) */
+	--prim-color-blue-700: #004085; /** Blue scale step 700 (usage-count: 5) */
+	--prim-color-blue-800: #02123d; /** Blue scale step 800 (usage-count: 45) */
+	--prim-color-teal-200: #abdde5; /** Teal scale step 200 (usage-count: 4) */
+	--prim-color-teal-500: #14b8a6; /** Teal scale step 500 (usage-count: 7) */
+	--prim-color-teal-600: #17a2b8; /** Teal scale step 600 (usage-count: 17) */
+	--prim-color-teal-700: #00786f; /** Teal scale step 700 (usage-count: 45) */
+	--prim-color-teal-800: #0c5460; /** Teal scale step 800 (usage-count: 5) */
+	--prim-color-green-200: #b1dfbb; /** Green scale step 200 (usage-count: 4) */
+	--prim-color-green-500: #8bc34a; /** Green scale step 500 (usage-count: 80) */
+	--prim-color-green-600: #28a745; /** Green scale step 600 (usage-count: 31) */
+	--prim-color-green-700: #497615; /** Green scale step 700 (usage-count: 45) */
+	--prim-color-green-800: #155724; /** Green scale step 800 (usage-count: 5) */
+	--prim-color-red-100: #fae6e9; /** Red scale step 100 (usage-count: 2; retained per Checkpoint 1 for --destructive-subtle error-surface role) */
+	--prim-color-red-200: #f1b1b7; /** Red scale step 200 (usage-count: 4) */
+	--prim-color-red-500: #dc3545; /** Red scale step 500 (usage-count: 30) */
+	--prim-color-red-600: #ce0022; /** Red scale step 600 (usage-count: 45) */
+	--prim-color-red-700: #721c24; /** Red scale step 700 (usage-count: 5) */
+	--prim-color-orange-200: #ffe7a0; /** Orange scale step 200 (usage-count: 4) */
+	--prim-color-orange-400: #ffa723; /** Orange scale step 400 (usage-count: 101) */
+	--prim-color-orange-500: #ffc107; /** Orange scale step 500 (usage-count: 17) */
+	--prim-color-orange-600: #dd6e00; /** Orange scale step 600 (usage-count: 90) */
+	--prim-color-orange-700: #856404; /** Orange scale step 700 (usage-count: 5) */
+	--prim-elevation-0: none; /** No shadow — flat surface */
+	--prim-elevation-1: 0px 0px 2px 0px rgba(0,0,0,0.5), 1px 1px 3px 0px rgba(0,0,0,0.4); /** Subtle raise — buttons and interactive elements (absorbs black-alpha 50/40) */
+	--prim-elevation-2: 0px 3px 6px 0px rgba(0,0,0,0.16), 0px 3px 6px 0px rgba(0,0,0,0.23); /** Cards and panels — slightly elevated containers (absorbs black-alpha 16/23) */
+	--prim-elevation-3: 2px 0px 10px 0px rgba(0,0,0,0.25); /** Dropdowns and popovers — floating elements (absorbs black-alpha 25) */
+	--prim-elevation-4: 0px 4px 8px 0px rgba(0,0,0,0.2), 0px 6px 20px 0px rgba(0,0,0,0.19); /** Modals and dialogs — prominent overlays (absorbs black-alpha 20/19) */
+	--prim-font-sans: "Roboto", sans-serif; /** Primary sans-serif font stack (usage-count: 10) */
+	--prim-font-mono: SFMono-Regular, "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", monospace; /** Monospace font stack for code and fixed-width text (usage-count: 3) */
+	--prim-font-weight-normal: 400; /** Carried from Stage 0 */
+	--prim-font-weight-medium: 500; /** Carried from Stage 0 */
+	--prim-font-weight-semibold: 600; /** Carried from Stage 0 */
+	--prim-text-xs: 0.75rem; /** Extra-small text — 12px (usage-count: 13) */
+	--prim-text-sm: 0.8125rem; /** Small text — 13px (usage-count: 14) */
+	--prim-text-base: 0.875rem; /** Base body text size — 14px (usage-count: 21) */
+	--prim-text-lg: 1rem; /** Large text — 16px (usage-count: 21) */
+	--prim-text-xl: 1.125rem; /** Heading 3 — 18px (usage-count: 15) */
+	--prim-text-2xl: 1.375rem; /** Heading 2 size — 22px (usage-count: 5) */
+	--prim-text-3xl: 1.75rem; /** Heading 1 size — 28px (usage-count: 1) */
+	--prim-leading-none: 1; /** No extra leading — line-height 1 (usage-count: 7) */
+	--prim-leading-tight: 1.25; /** Tight leading — line-height 1.25 (usage-count: 1) */
+	--prim-leading-snug: 1.375; /** Snug leading — line-height 1.375 (usage-count: 1) */
+	--prim-leading-normal: 1.5; /** Normal leading — line-height 1.5 (usage-count: 32) */
+	--prim-leading-relaxed: 1.625; /** Relaxed leading — line-height 1.625 (usage-count: 1) */
+	--prim-leading-loose: 2; /** Loose leading — line-height 2 (usage-count: 1) */
+	--prim-motion-duration-fast: 0.1s; /** Fast transition — 100ms (usage-count: 64) */
+	--prim-motion-duration-normal: 0.15s; /** Normal transition — 150ms (usage-count: 161) */
+	--prim-motion-duration-slow: 0.25s; /** Slow transition — 250ms (usage-count: 4) */
+	--prim-motion-duration-deliberate: 0.4s; /** Deliberate animation — 400ms (usage-count: 5) */
+	--prim-motion-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1); /** Standard ease-in-out — smooth acceleration and deceleration (usage-count: 213) */
+	--prim-motion-ease-linear: cubic-bezier(0, 0, 1, 1); /** Linear — constant speed, no easing (usage-count: 24) */
+	--prim-motion-ease-default: cubic-bezier(0.25, 0.1, 0.25, 1); /** Browser default ease — slight acceleration then deceleration (usage-count: 29) */
+	--prim-motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1); /** Ease-out — decelerates into resting position (usage-count: 4) */
+	--prim-motion-ease-in: cubic-bezier(0.42, 0, 1, 1); /** Ease-in — accelerates from resting position (usage-count: 5) */
+	--prim-radius-none: 0; /** No rounding — sharp corners (usage-count: 80) */
+	--prim-radius-sm: 0.25rem; /** Small radius — 4px (usage-count: 10) */
+	--prim-radius-md: 0.375rem; /** Medium radius — 6px (usage-count: 43) */
+	--prim-radius-lg: 0.5rem; /** Large radius — 8px (usage-count: 10) */
+	--prim-radius-full: 50%; /** Full radius — circular / pill shape (usage-count: 7) */
 	--prim-size-control-sm: 1.75rem;
 	--prim-size-control-md: 2.25rem;
 	--prim-size-control-lg: 2.75rem;
 	--prim-size-row-compact: 2.25rem;
 	--prim-size-row-default: 2.75rem;
 	--prim-size-row-comfortable: 3.25rem;
-	--prim-space-1: 0.25rem;
-	--prim-space-2: 0.5rem;
-	--prim-space-3: 0.75rem;
-	--prim-space-4: 1rem;
-	--prim-space-5: 1.25rem;
-	--prim-space-6: 1.5rem;
-	--prim-space-1-5: 0.375rem;
-	--prim-space-2-5: 0.625rem;
+	--prim-space-0: 0; /** Zero spacing — no margin or padding (usage-count: 75) */
+	--prim-space-1: 0.25rem; /** Spacing step 1 — 4px (usage-count: 99) */
+	--prim-space-2: 0.5rem; /** Spacing step 2 — 8px (usage-count: 150) */
+	--prim-space-3: 0.75rem; /** Spacing step 3 — 12px (usage-count: 1) */
+	--prim-space-4: 1rem; /** Spacing step 4 — 16px (usage-count: 156) */
+	--prim-space-6: 1.5rem; /** Spacing step 6 — 24px (usage-count: 112) */
+	--prim-space-8: 2rem; /** Spacing step 8 — 32px (usage-count: 1) */
+	--prim-space-12: 3rem; /** Spacing step 12 — 48px (usage-count: 71) */
+	--prim-space-16: 4rem; /** Spacing step 16 — 64px (usage-count: 1) */
+	--prim-space-2-5: 0.625rem; /** Carried from Stage 0 for button sm inset padding */
 }
 
-/* TIER 2 — SEMANTIC TOKENS (role aliases -> var(--prim-*)) */
+/* TIER 2 — SEMANTIC TOKENS (shadcn role aliases -> var(--prim-*)) */
 
 :root,
 [data-theme="light"] {
-	--sem-color-bg-canvas: var(--prim-color-slate-50);
-	--sem-color-bg-surface: var(--prim-color-slate-0);
-	--sem-color-bg-subtle: var(--prim-color-slate-100);
-	--sem-color-bg-hover: var(--prim-color-slate-100);
-	--sem-color-bg-selected: var(--prim-color-blue-50);
-	--sem-color-bg-transparent: var(--prim-color-transparent);
-	--sem-color-fg-primary: var(--prim-color-slate-900);
-	--sem-color-fg-secondary: var(--prim-color-slate-600);
-	--sem-color-fg-muted: var(--prim-color-slate-500);
-	--sem-color-fg-on-accent: var(--prim-color-slate-0);
-	--sem-color-accent-default: var(--prim-color-blue-600);
-	--sem-color-accent-hover: var(--prim-color-blue-700);
-	--sem-color-accent-active: var(--prim-color-blue-800);
-	--sem-color-accent-subtle: var(--prim-color-blue-100);
-	--sem-color-danger-default: var(--prim-color-red-600);
-	--sem-color-danger-hover: var(--prim-color-red-700);
-	--sem-color-danger-subtle: var(--prim-color-red-50);
-	--sem-color-success-fg: var(--prim-color-emerald-600);
-	--sem-color-success-subtle: var(--prim-color-emerald-50);
-	--sem-color-warning-fg: var(--prim-color-amber-600);
-	--sem-color-warning-subtle: var(--prim-color-amber-50);
-	--sem-color-border-default: var(--prim-color-slate-200);
-	--sem-color-border-strong: var(--prim-color-slate-300);
-	--sem-color-border-focus: var(--prim-color-blue-500);
-	--sem-density-row-height: var(--prim-size-row-default);
-	--sem-density-cell-px: var(--prim-space-3);
-	--sem-density-cell-py: var(--prim-space-2);
-	--sem-control-height-sm: var(--prim-size-control-sm);
-	--sem-control-height-md: var(--prim-size-control-md);
-	--sem-control-height-lg: var(--prim-size-control-lg);
-	--sem-space-inset-sm: var(--prim-space-2-5);
-	--sem-space-inset-md: var(--prim-space-3);
-	--sem-space-inset-lg: var(--prim-space-4);
-	--sem-radius-control: var(--prim-radius-md);
-	--sem-radius-surface: var(--prim-radius-lg);
-	--sem-text-size-sm: var(--prim-text-xs);
-	--sem-text-size-md: var(--prim-text-sm);
-	--sem-text-size-lg: var(--prim-text-base);
-	--sem-font-weight-strong: var(--prim-font-weight-medium);
+	--background: var(--prim-color-white); /** Default page background, maps to Bootstrap bg-white/bg-light */
+	--foreground: var(--prim-color-gray-800); /** Default text colour on background (Bootstrap dark intent; accepted #202020) */
+	--card: var(--prim-color-white); /** Card surface background */
+	--card-foreground: var(--prim-color-black); /** Text colour on card surfaces */
+	--popover: var(--prim-color-white); /** Popover/dropdown surface background */
+	--popover-foreground: var(--prim-color-black); /** Text colour on popover surfaces */
+	--primary: var(--prim-color-blue-400); /** Primary action colour (OPEN displacement: #366bf1 vs Bootstrap #007bff) */
+	--primary-foreground: var(--prim-color-white); /** Text colour on primary surfaces (white, WCAG AA verified) */
+	--primary-hover: var(--prim-color-blue-600); /** Primary action hover background */
+	--primary-active: var(--prim-color-blue-700); /** Primary action active/pressed background */
+	--primary-subtle: var(--prim-color-blue-100); /** Subtle primary surface tint (e.g. table saving indicator) */
+	--secondary: var(--prim-color-gray-500); /** Secondary action colour (Bootstrap secondary exact match) */
+	--secondary-foreground: var(--prim-color-white); /** Text colour on secondary surfaces (white, WCAG AA verified) */
+	--muted: var(--prim-color-blue-50); /** Muted/subdued surface (Bootstrap light exact match) */
+	--muted-foreground: var(--prim-color-gray-500); /** Text colour on muted surfaces */
+	--accent: var(--prim-color-teal-600); /** Accent colour mapped from Bootstrap info (exact match) */
+	--accent-foreground: var(--prim-color-white); /** Text colour on accent surfaces (white) */
+	--destructive: var(--prim-color-red-500); /** Destructive/error state colour (Bootstrap danger exact match) */
+	--destructive-foreground: var(--prim-color-white); /** Text colour on destructive surfaces (white, WCAG AA verified) */
+	--destructive-hover: var(--prim-color-red-600); /** Destructive action hover background */
+	--destructive-subtle: var(--prim-color-red-100); /** Subtle destructive/error surface role (e.g. table error-bg) */
+	--border: var(--prim-color-blue-100); /** Default border colour (Bootstrap border exact match) */
+	--border-strong: var(--prim-color-gray-300); /** Strong control border independent of OPEN input displacement */
+	--input: var(--prim-color-gray-200); /** Form input border colour (OPEN displacement: #cccccc vs Bootstrap #ced4da) */
+	--ring: var(--prim-color-blue-400); /** Focus ring colour (apply opacity at point of use) */
+	--success: var(--prim-color-green-600); /** Custom extension — Bootstrap success exact match */
+	--success-foreground: var(--prim-color-white); /** Custom extension — text on success surfaces (white) */
+	--success-subtle: var(--prim-color-green-200); /** Custom extension — subtle success surface tint */
+	--warning: var(--prim-color-orange-500); /** Custom extension — Bootstrap warning exact match */
+	--warning-foreground: var(--prim-color-black); /** Custom extension — text on warning surfaces (black, WCAG AAA verified) */
+	--warning-subtle: var(--prim-color-orange-200); /** Custom extension — subtle warning surface tint */
+	--info: var(--prim-color-teal-600); /** Custom extension — Bootstrap info exact match */
+	--info-foreground: var(--prim-color-white); /** Custom extension — text on info surfaces (white) */
+	--info-subtle: var(--prim-color-teal-200); /** Custom extension — subtle info surface tint */
+	--surface-hover: var(--prim-color-gray-100); /** Interactive surface hover background */
+	--surface-selected: var(--prim-color-blue-50); /** Selected row/item surface background */
+	--surface-transparent: var(--prim-color-transparent); /** Transparent background for ghost/reset controls */
+	--overlay: var(--prim-color-black); /** Backdrop/scrim base colour; apply opacity at point of use (e.g. bg-overlay/50) */
+	--density-row-height: var(--prim-size-row-default); /** Default table row height (carried from Stage 0; not in extraction) */
+	--density-cell-px: var(--prim-space-3); /** Default table cell horizontal padding (carried from Stage 0; not in extraction) */
+	--density-cell-py: var(--prim-space-2); /** Default table cell vertical padding (carried from Stage 0; not in extraction) */
+	--elevation-flat: var(--prim-elevation-0); /** Flat surface — no shadow */
+	--elevation-subtle: var(--prim-elevation-1); /** Subtle elevation — buttons and interactive controls */
+	--elevation-raised: var(--prim-elevation-2); /** Raised surface — cards and panels (from extraction sem-elevation.json) */
+	--elevation-floating: var(--prim-elevation-3); /** Floating surface — dropdowns and popovers */
+	--elevation-overlay: var(--prim-elevation-4); /** Overlay surface — modals and dialogs */
+	--control-height-sm: var(--prim-size-control-sm);
+	--control-height-md: var(--prim-size-control-md);
+	--control-height-lg: var(--prim-size-control-lg);
+	--control-px-sm: var(--prim-space-2-5);
+	--control-px-md: var(--prim-space-3);
+	--control-px-lg: var(--prim-space-4);
+	--space-inset-sm: var(--prim-space-2);
+	--space-inset-md: var(--prim-space-4);
+	--space-inset-lg: var(--prim-space-6);
+	--space-stack-sm: var(--prim-space-2);
+	--space-stack-md: var(--prim-space-4);
+	--space-stack-lg: var(--prim-space-6);
+	--space-inline-sm: var(--prim-space-2);
+	--space-inline-md: var(--prim-space-4);
+	--space-inline-lg: var(--prim-space-6);
+	--radius-sm: var(--prim-radius-sm);
+	--radius-control: var(--prim-radius-md);
+	--radius-surface: var(--prim-radius-lg);
+	--radius-full: var(--prim-radius-full);
+	--motion-duration-fast: var(--prim-motion-duration-fast);
+	--motion-duration-normal: var(--prim-motion-duration-normal);
+	--motion-duration-slow: var(--prim-motion-duration-slow);
+	--motion-ease-standard: var(--prim-motion-ease-in-out);
+	--motion-ease-enter: var(--prim-motion-ease-out);
+	--motion-ease-exit: var(--prim-motion-ease-in);
+	--text-size-sm: var(--prim-text-xs);
+	--text-size-md: var(--prim-text-base);
+	--text-size-lg: var(--prim-text-lg);
+	--text-leading-tight: var(--prim-leading-tight);
+	--text-leading-normal: var(--prim-leading-normal);
+	--font-weight-strong: var(--prim-font-weight-medium);
+	--font-family-sans: var(--prim-font-sans);
+	--font-family-mono: var(--prim-font-mono);
 }
 
 [data-theme="dark"] {
-	--sem-color-bg-canvas: var(--prim-color-slate-950);
-	--sem-color-bg-surface: var(--prim-color-slate-900);
-	--sem-color-bg-subtle: var(--prim-color-slate-800);
-	--sem-color-bg-hover: var(--prim-color-slate-800);
-	--sem-color-bg-selected: var(--prim-color-blue-800);
-	--sem-color-fg-primary: var(--prim-color-slate-50);
-	--sem-color-fg-secondary: var(--prim-color-slate-300);
-	--sem-color-fg-muted: var(--prim-color-slate-400);
-	--sem-color-fg-on-accent: var(--prim-color-slate-0);
-	--sem-color-accent-default: var(--prim-color-blue-500);
-	--sem-color-accent-hover: var(--prim-color-blue-600);
-	--sem-color-accent-active: var(--prim-color-blue-700);
-	--sem-color-accent-subtle: var(--prim-color-slate-800);
-	--sem-color-border-default: var(--prim-color-slate-800);
-	--sem-color-border-strong: var(--prim-color-slate-700);
-	--sem-color-border-focus: var(--prim-color-blue-500);
+	--background: var(--prim-color-gray-950); /** Dark mode canvas background (uses INVENTED prim.color.gray.950 = #121212, avoiding pure #000) */
+	--foreground: var(--prim-color-gray-100); /** Dark mode primary text on canvas (15.29:1 AAA) */
+	--card: var(--prim-color-gray-800); /** Dark mode card surface (#202020) */
+	--card-foreground: var(--prim-color-white); /** Dark mode text on card surface (16.29:1 AAA) */
+	--popover: var(--prim-color-gray-750); /** Dark mode elevated popover/dropdown surface (uses INVENTED prim.color.gray.750 = #2c2c2c) */
+	--popover-foreground: var(--prim-color-white); /** Dark mode text on popover surface (13.97:1 AAA) */
+	--primary: var(--prim-color-blue-300); /** Dark mode primary action colour (6.09:1 AA against #121212) */
+	--primary-foreground: var(--prim-color-gray-950); /** Dark mode text on primary surfaces (uses INVENTED prim.color.gray.950 = #121212, 6.09:1 AA) */
+	--primary-hover: var(--prim-color-blue-200); /** Dark mode primary hover background (12.2:1 AAA with #121212) */
+	--primary-active: var(--prim-color-blue-500); /** Dark mode primary active background (5.1:1 AA with #121212) */
+	--primary-subtle: var(--prim-color-blue-800); /** Dark mode subtle primary tint (#02123d) */
+	--secondary: var(--prim-color-gray-750); /** Dark mode secondary surface (uses INVENTED prim.color.gray.750 = #2c2c2c) */
+	--secondary-foreground: var(--prim-color-gray-100); /** Dark mode text on secondary surfaces (11.40:1 AAA) */
+	--muted: var(--prim-color-gray-750); /** Dark mode muted/subdued surface (uses INVENTED prim.color.gray.750 = #2c2c2c) */
+	--muted-foreground: var(--prim-color-gray-400); /** Dark mode muted text (6.18:1 on canvas, 5.37:1 on card, 4.60:1 on muted AA) */
+	--accent: var(--prim-color-teal-500); /** Dark mode accent colour (7.53:1 AAA with #121212) */
+	--accent-foreground: var(--prim-color-gray-950); /** Dark mode text on accent surfaces (uses INVENTED prim.color.gray.950 = #121212) */
+	--destructive-subtle: var(--prim-color-red-700); /** Dark mode subtle destructive/error surface (8.99:1 AAA with #e8e8e8) */
+	--border: var(--prim-color-gray-750); /** Dark mode default border (uses INVENTED prim.color.gray.750 = #2c2c2c) */
+	--border-strong: var(--prim-color-gray-700); /** Dark mode strong border (#4f4f4f) */
+	--input: var(--prim-color-gray-700); /** Dark mode form input border (#4f4f4f) */
+	--ring: var(--prim-color-blue-300); /** Dark mode focus ring colour (#638efe) */
+	--success: var(--prim-color-green-500); /** Dark mode success colour (8.92:1 AAA with #121212) */
+	--success-foreground: var(--prim-color-gray-950); /** Dark mode text on success surfaces (uses INVENTED prim.color.gray.950 = #121212) */
+	--success-subtle: var(--prim-color-green-800); /** Dark mode subtle success surface (#155724) */
+	--warning: var(--prim-color-orange-400); /** Dark mode warning colour (9.64:1 AAA with #121212) */
+	--warning-foreground: var(--prim-color-gray-950); /** Dark mode text on warning surfaces (uses INVENTED prim.color.gray.950 = #121212) */
+	--warning-subtle: var(--prim-color-orange-700); /** Dark mode subtle warning surface (#856404) */
+	--info: var(--prim-color-teal-500); /** Dark mode info colour (7.53:1 AAA with #121212) */
+	--info-foreground: var(--prim-color-gray-950); /** Dark mode text on info surfaces (uses INVENTED prim.color.gray.950 = #121212) */
+	--info-subtle: var(--prim-color-teal-800); /** Dark mode subtle info surface (#0c5460) */
+	--surface-hover: var(--prim-color-gray-725); /** Dark mode interactive hover surface (uses INVENTED prim.color.gray.725 = #363636, one step lighter than #2c2c2c muted; 9.86:1 AAA for soft/secondary/row fg, 3.98:1 for ghost muted-fg) */
+	--surface-selected: var(--prim-color-blue-800); /** Dark mode selected surface (#02123d, 14.82:1 AAA with #e8e8e8) */
 }
 
 [data-density="compact"] {
-	--sem-density-row-height: var(--prim-size-row-compact);
-	--sem-density-cell-px: var(--prim-space-2);
-	--sem-density-cell-py: var(--prim-space-1);
+	--density-row-height: var(--prim-size-row-compact); /** Compact table row height (carried from Stage 0; not in extraction) */
+	--density-cell-px: var(--prim-space-2); /** Compact table cell horizontal padding (carried from Stage 0; not in extraction) */
+	--density-cell-py: var(--prim-space-1); /** Compact table cell vertical padding (carried from Stage 0; not in extraction) */
 }
 
 [data-density="comfortable"] {
-	--sem-density-row-height: var(--prim-size-row-comfortable);
-	--sem-density-cell-px: var(--prim-space-4);
-	--sem-density-cell-py: var(--prim-space-3);
+	--density-row-height: var(--prim-size-row-comfortable); /** Comfortable table row height (carried from Stage 0; not in extraction) */
+	--density-cell-px: var(--prim-space-4); /** Comfortable table cell horizontal padding (carried from Stage 0; not in extraction) */
+	--density-cell-py: var(--prim-space-3); /** Comfortable table cell vertical padding (carried from Stage 0; not in extraction) */
 }
 
-/* TIER 3 — COMPONENT TOKENS (alias-only -> var(--sem-*)) */
+/* TIER 3 — COMPONENT TOKENS (alias-only -> var(--<semantic>)) */
 
 :root {
-	--cmp-button-radius: var(--sem-radius-control);
-	--cmp-button-font-weight: var(--sem-font-weight-strong);
-	--cmp-button-h-sm: var(--sem-control-height-sm);
-	--cmp-button-h-md: var(--sem-control-height-md);
-	--cmp-button-h-lg: var(--sem-control-height-lg);
-	--cmp-button-px-sm: var(--sem-space-inset-sm);
-	--cmp-button-px-md: var(--sem-space-inset-md);
-	--cmp-button-px-lg: var(--sem-space-inset-lg);
-	--cmp-button-text-sm: var(--sem-text-size-sm);
-	--cmp-button-text-md: var(--sem-text-size-md);
-	--cmp-button-text-lg: var(--sem-text-size-lg);
-	--cmp-button-primary-bg: var(--sem-color-accent-default);
-	--cmp-button-primary-bg-hover: var(--sem-color-accent-hover);
-	--cmp-button-primary-bg-active: var(--sem-color-accent-active);
-	--cmp-button-primary-fg: var(--sem-color-fg-on-accent);
-	--cmp-button-secondary-bg: var(--sem-color-bg-surface);
-	--cmp-button-secondary-bg-hover: var(--sem-color-bg-hover);
-	--cmp-button-secondary-fg: var(--sem-color-fg-primary);
-	--cmp-button-secondary-border: var(--sem-color-border-strong);
-	--cmp-button-soft-bg: var(--sem-color-bg-subtle);
-	--cmp-button-soft-bg-hover: var(--sem-color-bg-hover);
-	--cmp-button-soft-fg: var(--sem-color-fg-primary);
-	--cmp-button-soft-border: var(--sem-color-border-default);
-	--cmp-button-ghost-bg: var(--sem-color-bg-transparent);
-	--cmp-button-ghost-bg-hover: var(--sem-color-bg-hover);
-	--cmp-button-ghost-fg: var(--sem-color-fg-secondary);
-	--cmp-button-danger-bg: var(--sem-color-danger-default);
-	--cmp-button-danger-bg-hover: var(--sem-color-danger-hover);
-	--cmp-button-danger-fg: var(--sem-color-fg-on-accent);
-	--cmp-table-bg: var(--sem-color-bg-surface);
-	--cmp-table-header-bg: var(--sem-color-bg-subtle);
-	--cmp-table-header-fg: var(--sem-color-fg-secondary);
-	--cmp-table-row-bg: var(--sem-color-bg-surface);
-	--cmp-table-row-hover-bg: var(--sem-color-bg-hover);
-	--cmp-table-row-selected-bg: var(--sem-color-bg-selected);
-	--cmp-table-border: var(--sem-color-border-default);
-	--cmp-table-radius: var(--sem-radius-surface);
-	--cmp-table-row-height: var(--sem-density-row-height);
-	--cmp-table-cell-px: var(--sem-density-cell-px);
-	--cmp-table-cell-py: var(--sem-density-cell-py);
-	--cmp-table-cell-edit-ring: var(--sem-color-border-focus);
-	--cmp-table-cell-saving-bg: var(--sem-color-accent-subtle);
-	--cmp-table-cell-error-bg: var(--sem-color-danger-subtle);
-	--cmp-table-cell-error-ring: var(--sem-color-danger-default);
+	--cmp-button-radius: var(--radius-control);
+	--cmp-button-font-weight: var(--font-weight-strong);
+	--cmp-button-h-sm: var(--control-height-sm);
+	--cmp-button-h-md: var(--control-height-md);
+	--cmp-button-h-lg: var(--control-height-lg);
+	--cmp-button-px-sm: var(--control-px-sm);
+	--cmp-button-px-md: var(--control-px-md);
+	--cmp-button-px-lg: var(--control-px-lg);
+	--cmp-button-text-sm: var(--text-size-sm);
+	--cmp-button-text-md: var(--text-size-md);
+	--cmp-button-text-lg: var(--text-size-lg);
+	--cmp-button-primary-bg: var(--primary);
+	--cmp-button-primary-bg-hover: var(--primary-hover);
+	--cmp-button-primary-bg-active: var(--primary-active);
+	--cmp-button-primary-fg: var(--primary-foreground);
+	--cmp-button-secondary-bg: var(--card);
+	--cmp-button-secondary-bg-hover: var(--surface-hover);
+	--cmp-button-secondary-fg: var(--foreground);
+	--cmp-button-secondary-border: var(--border-strong);
+	--cmp-button-soft-bg: var(--muted);
+	--cmp-button-soft-bg-hover: var(--surface-hover);
+	--cmp-button-soft-fg: var(--foreground);
+	--cmp-button-soft-border: var(--border);
+	--cmp-button-ghost-bg: var(--surface-transparent);
+	--cmp-button-ghost-bg-hover: var(--surface-hover);
+	--cmp-button-ghost-fg: var(--muted-foreground);
+	--cmp-button-danger-bg: var(--destructive);
+	--cmp-button-danger-bg-hover: var(--destructive-hover);
+	--cmp-button-danger-fg: var(--destructive-foreground);
+	--cmp-table-bg: var(--card);
+	--cmp-table-header-bg: var(--muted);
+	--cmp-table-header-fg: var(--muted-foreground);
+	--cmp-table-row-bg: var(--card);
+	--cmp-table-row-hover-bg: var(--surface-hover);
+	--cmp-table-row-selected-bg: var(--surface-selected);
+	--cmp-table-border: var(--border);
+	--cmp-table-radius: var(--radius-surface);
+	--cmp-table-row-height: var(--density-row-height);
+	--cmp-table-cell-px: var(--density-cell-px);
+	--cmp-table-cell-py: var(--density-cell-py);
+	--cmp-table-cell-edit-ring: var(--ring);
+	--cmp-table-cell-saving-bg: var(--primary-subtle);
+	--cmp-table-cell-error-bg: var(--destructive-subtle);
+	--cmp-table-cell-error-ring: var(--destructive);
 }
 
 /* TAILWIND V4 @theme inline MAPPING */
 
 @theme inline {
-	--font-sans: var(--prim-font-sans);
-	--font-mono: var(--prim-font-mono);
-	--color-canvas: var(--sem-color-bg-canvas);
-	--color-surface: var(--sem-color-bg-surface);
-	--color-subtle: var(--sem-color-bg-subtle);
-	--color-surface-hover: var(--sem-color-bg-hover);
-	--color-surface-selected: var(--sem-color-bg-selected);
-	--color-fg-primary: var(--sem-color-fg-primary);
-	--color-fg-secondary: var(--sem-color-fg-secondary);
-	--color-fg-muted: var(--sem-color-fg-muted);
-	--color-fg-on-accent: var(--sem-color-fg-on-accent);
-	--color-accent: var(--sem-color-accent-default);
-	--color-accent-hover: var(--sem-color-accent-hover);
-	--color-accent-active: var(--sem-color-accent-active);
-	--color-accent-subtle: var(--sem-color-accent-subtle);
-	--color-danger: var(--sem-color-danger-default);
-	--color-danger-hover: var(--sem-color-danger-hover);
-	--color-danger-subtle: var(--sem-color-danger-subtle);
-	--color-border-default: var(--sem-color-border-default);
-	--color-border-strong: var(--sem-color-border-strong);
-	--color-border-focus: var(--sem-color-border-focus);
+	--font-sans: var(--font-family-sans);
+	--font-mono: var(--font-family-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-card: var(--card);
+	--color-card-foreground: var(--card-foreground);
+	--color-popover: var(--popover);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-primary: var(--primary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-primary-hover: var(--primary-hover);
+	--color-primary-active: var(--primary-active);
+	--color-primary-subtle: var(--primary-subtle);
+	--color-secondary: var(--secondary);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-muted: var(--muted);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-accent: var(--accent);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-destructive: var(--destructive);
+	--color-destructive-foreground: var(--destructive-foreground);
+	--color-destructive-hover: var(--destructive-hover);
+	--color-destructive-subtle: var(--destructive-subtle);
+	--color-border: var(--border);
+	--color-border-strong: var(--border-strong);
+	--color-input: var(--input);
+	--color-ring: var(--ring);
+	--color-success: var(--success);
+	--color-success-foreground: var(--success-foreground);
+	--color-success-subtle: var(--success-subtle);
+	--color-warning: var(--warning);
+	--color-warning-foreground: var(--warning-foreground);
+	--color-warning-subtle: var(--warning-subtle);
+	--color-info: var(--info);
+	--color-info-foreground: var(--info-foreground);
+	--color-info-subtle: var(--info-subtle);
+	--color-surface-hover: var(--surface-hover);
+	--color-surface-selected: var(--surface-selected);
+	--color-surface-transparent: var(--surface-transparent);
+	--color-overlay: var(--overlay);
+	--color-canvas: var(--background);
+	--color-surface: var(--card);
+	--color-subtle: var(--muted);
+	--color-fg-primary: var(--foreground);
+	--color-fg-secondary: var(--muted-foreground);
+	--color-fg-muted: var(--muted-foreground);
+	--color-fg-on-accent: var(--primary-foreground);
+	--color-accent-hover: var(--primary-hover);
+	--color-accent-active: var(--primary-active);
+	--color-accent-subtle: var(--primary-subtle);
+	--color-danger: var(--destructive);
+	--color-danger-hover: var(--destructive-hover);
+	--color-danger-subtle: var(--destructive-subtle);
+	--color-border-default: var(--border);
+	--color-border-focus: var(--ring);
+	--shadow-flat: var(--elevation-flat);
+	--shadow-subtle: var(--elevation-subtle);
+	--shadow-raised: var(--elevation-raised);
+	--shadow-floating: var(--elevation-floating);
+	--shadow-overlay: var(--elevation-overlay);
+	--spacing-inset-sm: var(--space-inset-sm);
+	--spacing-inset-md: var(--space-inset-md);
+	--spacing-inset-lg: var(--space-inset-lg);
+	--spacing-stack-sm: var(--space-stack-sm);
+	--spacing-stack-md: var(--space-stack-md);
+	--spacing-stack-lg: var(--space-stack-lg);
+	--spacing-inline-sm: var(--space-inline-sm);
+	--spacing-inline-md: var(--space-inline-md);
+	--spacing-inline-lg: var(--space-inline-lg);
 	--color-btn-primary: var(--cmp-button-primary-bg);
 	--color-btn-primary-hover: var(--cmp-button-primary-bg-hover);
 	--color-btn-primary-active: var(--cmp-button-primary-bg-active);

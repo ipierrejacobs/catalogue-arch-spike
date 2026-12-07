@@ -26,37 +26,90 @@ const GENERIC_FONT_FAMILIES = new Set([
 ]);
 
 /**
- * Exact Tailwind v4 `@theme inline` utility-to-token mapping matching the
- * Phase 2 seed contract (`packages/tokens/src/tokens.css`).
+ * Tailwind v4 `@theme inline` utility-to-token mapping for the Phase 3
+ * rationalised shadcn semantic layer + stable `--cmp-*` brick tokens.
  */
 export const TAILWIND_THEME_MAP = [
-	["--font-sans", "prim.font.sans"],
-	["--font-mono", "prim.font.mono"],
+	// Typography families
+	["--font-sans", "font.family.sans"],
+	["--font-mono", "font.family.mono"],
 
-	["--color-canvas", "sem.color.bg.canvas"],
-	["--color-surface", "sem.color.bg.surface"],
-	["--color-subtle", "sem.color.bg.subtle"],
-	["--color-surface-hover", "sem.color.bg.hover"],
-	["--color-surface-selected", "sem.color.bg.selected"],
+	// Adopted shadcn semantic color roles (--color-* namespace)
+	["--color-background", "background"],
+	["--color-foreground", "foreground"],
+	["--color-card", "card"],
+	["--color-card-foreground", "card-foreground"],
+	["--color-popover", "popover"],
+	["--color-popover-foreground", "popover-foreground"],
+	["--color-primary", "primary"],
+	["--color-primary-foreground", "primary-foreground"],
+	["--color-primary-hover", "primary-hover"],
+	["--color-primary-active", "primary-active"],
+	["--color-primary-subtle", "primary-subtle"],
+	["--color-secondary", "secondary"],
+	["--color-secondary-foreground", "secondary-foreground"],
+	["--color-muted", "muted"],
+	["--color-muted-foreground", "muted-foreground"],
+	["--color-accent", "accent"],
+	["--color-accent-foreground", "accent-foreground"],
+	["--color-destructive", "destructive"],
+	["--color-destructive-foreground", "destructive-foreground"],
+	["--color-destructive-hover", "destructive-hover"],
+	["--color-destructive-subtle", "destructive-subtle"],
+	["--color-border", "border"],
+	["--color-border-strong", "border-strong"],
+	["--color-input", "input"],
+	["--color-ring", "ring"],
+	["--color-success", "success"],
+	["--color-success-foreground", "success-foreground"],
+	["--color-success-subtle", "success-subtle"],
+	["--color-warning", "warning"],
+	["--color-warning-foreground", "warning-foreground"],
+	["--color-warning-subtle", "warning-subtle"],
+	["--color-info", "info"],
+	["--color-info-foreground", "info-foreground"],
+	["--color-info-subtle", "info-subtle"],
+	["--color-surface-hover", "surface-hover"],
+	["--color-surface-selected", "surface-selected"],
+	["--color-surface-transparent", "surface-transparent"],
+	["--color-overlay", "overlay"],
 
-	["--color-fg-primary", "sem.color.fg.primary"],
-	["--color-fg-secondary", "sem.color.fg.secondary"],
-	["--color-fg-muted", "sem.color.fg.muted"],
-	["--color-fg-on-accent", "sem.color.fg.on-accent"],
+	// Preserved Stage 0 @theme inline utility aliases -> shadcn semantics (zero ui-core edits)
+	["--color-canvas", "background"],
+	["--color-surface", "card"],
+	["--color-subtle", "muted"],
+	["--color-fg-primary", "foreground"],
+	["--color-fg-secondary", "muted-foreground"],
+	["--color-fg-muted", "muted-foreground"],
+	["--color-fg-on-accent", "primary-foreground"],
+	["--color-accent-hover", "primary-hover"],
+	["--color-accent-active", "primary-active"],
+	["--color-accent-subtle", "primary-subtle"],
+	["--color-danger", "destructive"],
+	["--color-danger-hover", "destructive-hover"],
+	["--color-danger-subtle", "destructive-subtle"],
+	["--color-border-default", "border"],
+	["--color-border-focus", "ring"],
 
-	["--color-accent", "sem.color.accent.default"],
-	["--color-accent-hover", "sem.color.accent.hover"],
-	["--color-accent-active", "sem.color.accent.active"],
-	["--color-accent-subtle", "sem.color.accent.subtle"],
+	// Semantic elevation shadows
+	["--shadow-flat", "elevation.flat"],
+	["--shadow-subtle", "elevation.subtle"],
+	["--shadow-raised", "elevation.raised"],
+	["--shadow-floating", "elevation.floating"],
+	["--shadow-overlay", "elevation.overlay"],
 
-	["--color-danger", "sem.color.danger.default"],
-	["--color-danger-hover", "sem.color.danger.hover"],
-	["--color-danger-subtle", "sem.color.danger.subtle"],
+	// Semantic spacing utilities
+	["--spacing-inset-sm", "space.inset.sm"],
+	["--spacing-inset-md", "space.inset.md"],
+	["--spacing-inset-lg", "space.inset.lg"],
+	["--spacing-stack-sm", "space.stack.sm"],
+	["--spacing-stack-md", "space.stack.md"],
+	["--spacing-stack-lg", "space.stack.lg"],
+	["--spacing-inline-sm", "space.inline.sm"],
+	["--spacing-inline-md", "space.inline.md"],
+	["--spacing-inline-lg", "space.inline.lg"],
 
-	["--color-border-default", "sem.color.border.default"],
-	["--color-border-strong", "sem.color.border.strong"],
-	["--color-border-focus", "sem.color.border.focus"],
-
+	// Stable brick component tokens (button + table)
 	["--color-btn-primary", "cmp.button.primary.bg"],
 	["--color-btn-primary-hover", "cmp.button.primary.bg-hover"],
 	["--color-btn-primary-active", "cmp.button.primary.bg-active"],
@@ -213,7 +266,9 @@ async function formatTailwindThemeBlock() {
 			"tokens/primitive/*.tokens.json",
 			"tokens/semantic/color.light.tokens.json",
 			"tokens/semantic/density.default.tokens.json",
+			"tokens/semantic/elevation.tokens.json",
 			"tokens/semantic/layout.tokens.json",
+			"tokens/semantic/motion.tokens.json",
 			"tokens/semantic/typography.tokens.json",
 			"tokens/component/*.tokens.json",
 		].map(abs),
@@ -240,10 +295,14 @@ export async function buildTokens({ write = true } = {}) {
 	const semanticDefaultFiles = [
 		"tokens/semantic/color.light.tokens.json",
 		"tokens/semantic/density.default.tokens.json",
+		"tokens/semantic/elevation.tokens.json",
 		"tokens/semantic/layout.tokens.json",
+		"tokens/semantic/motion.tokens.json",
 		"tokens/semantic/typography.tokens.json",
 	];
 	const componentFiles = ["tokens/component/*.tokens.json"];
+	const isSemanticToken = (token) =>
+		token.path[0] !== "prim" && token.path[0] !== "cmp";
 
 	const [
 		primitiveCss,
@@ -262,25 +321,25 @@ export async function buildTokens({ write = true } = {}) {
 			include: primitiveFiles,
 			source: semanticDefaultFiles,
 			selector: ':root,\n[data-theme="light"]',
-			filter: (token) => token.path[0] === "sem",
+			filter: isSemanticToken,
 		}),
 		formatCssBlock({
 			include: primitiveFiles,
 			source: ["tokens/semantic/color.dark.tokens.json"],
 			selector: '[data-theme="dark"]',
-			filter: (token) => token.path[0] === "sem",
+			filter: isSemanticToken,
 		}),
 		formatCssBlock({
 			include: primitiveFiles,
 			source: ["tokens/semantic/density.compact.tokens.json"],
 			selector: '[data-density="compact"]',
-			filter: (token) => token.path[0] === "sem",
+			filter: isSemanticToken,
 		}),
 		formatCssBlock({
 			include: primitiveFiles,
 			source: ["tokens/semantic/density.comfortable.tokens.json"],
 			selector: '[data-density="comfortable"]',
-			filter: (token) => token.path[0] === "sem",
+			filter: isSemanticToken,
 		}),
 		formatCssBlock({
 			include: [...primitiveFiles, ...semanticDefaultFiles],
@@ -300,12 +359,12 @@ export async function buildTokens({ write = true } = {}) {
 		header,
 		"/* TIER 1 — PRIMITIVE TOKENS (raw scales) */",
 		primitiveCss,
-		"/* TIER 2 — SEMANTIC TOKENS (role aliases -> var(--prim-*)) */",
+		"/* TIER 2 — SEMANTIC TOKENS (shadcn role aliases -> var(--prim-*)) */",
 		semanticLightCss,
 		semanticDarkCss,
 		densityCompactCss,
 		densityComfortableCss,
-		"/* TIER 3 — COMPONENT TOKENS (alias-only -> var(--sem-*)) */",
+		"/* TIER 3 — COMPONENT TOKENS (alias-only -> var(--<semantic>)) */",
 		componentCss,
 		"/* TAILWIND V4 @theme inline MAPPING */",
 		tailwindThemeCss,

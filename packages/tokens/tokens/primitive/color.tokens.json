@@ -43,6 +43,10 @@
 					"$value": "#4f4f4f",
 					"$description": "Gray scale step 700 (usage-count: 46)"
 				},
+				"725": {
+					"$value": "#363636",
+					"$description": "INVENTED for dark mode — interactive hover surface, one step lighter than gray.750 muted (L=21.2%)"
+				},
 				"750": {
 					"$value": "#2c2c2c",
 					"$description": "INVENTED for dark mode — elevated surface / popover / muted / subtle / hover / default border (L=17.3%)"
