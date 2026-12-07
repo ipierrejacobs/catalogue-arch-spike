@@ -76,18 +76,20 @@ export function checkTokenDrift(paths = GENERATED_TOKEN_PATHS) {
 		return { ok: false, exitCode: 1 };
 	}
 
-	const porcelainOutput = (statusResult.stdout ?? "").trim();
+	const porcelainLines = (statusResult.stdout ?? "")
+		.split("\n")
+		.filter((line) => line.length > 0)
+		.filter((line) => line.startsWith("??") || line[1] !== " ");
+	const porcelainOutput = porcelainLines.join("\n");
 	const hasGitDiff = diffResult.status !== 0;
-	const hasPorcelain = porcelainOutput.length > 0;
+	const hasPorcelain = porcelainLines.length > 0;
 	const hasPrePostDrift = prePostDrifted.length > 0;
 
 	if (hasGitDiff || hasPorcelain || hasPrePostDrift) {
 		const driftedFiles = new Set(prePostDrifted);
-		if (porcelainOutput.length > 0) {
-			for (const line of porcelainOutput.split("\n")) {
-				const filePart = line.slice(3).trim();
-				if (filePart) driftedFiles.add(filePart);
-			}
+		for (const line of porcelainLines) {
+			const filePart = line.slice(3).trim();
+			if (filePart) driftedFiles.add(filePart);
 		}
 		if (driftedFiles.size === 0) {
 			for (const relPath of paths) {
