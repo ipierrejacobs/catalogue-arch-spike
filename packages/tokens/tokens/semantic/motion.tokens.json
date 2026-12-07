@@ -1,0 +1,16 @@
+{
+	"motion": {
+		"duration": {
+			"$type": "duration",
+			"fast": { "$value": "{prim.motion.duration.fast}" },
+			"normal": { "$value": "{prim.motion.duration.normal}" },
+			"slow": { "$value": "{prim.motion.duration.slow}" }
+		},
+		"ease": {
+			"$type": "cubicBezier",
+			"standard": { "$value": "{prim.motion.ease.in-out}" },
+			"enter": { "$value": "{prim.motion.ease.out}" },
+			"exit": { "$value": "{prim.motion.ease.in}" }
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"elevation": {
+		"$type": "shadow",
+		"flat": {
+			"$value": "{prim.elevation.0}",
+			"$description": "Flat surface — no shadow"
+		},
+		"subtle": {
+			"$value": "{prim.elevation.1}",
+			"$description": "Subtle elevation — buttons and interactive controls"
+		},
+		"raised": {
+			"$value": "{prim.elevation.2}",
+			"$description": "Raised surface — cards and panels (from extraction sem-elevation.json)"
+		},
+		"floating": {
+			"$value": "{prim.elevation.3}",
+			"$description": "Floating surface — dropdowns and popovers"
+		},
+		"overlay": {
+			"$value": "{prim.elevation.4}",
+			"$description": "Overlay surface — modals and dialogs"
+		}
+	}
+}

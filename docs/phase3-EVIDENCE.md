@@ -120,6 +120,10 @@ Where the live-pull seam is marked (so a seated engineer can swap the fixture fo
 §5 — Deviations / findings log
 Stage	Deviation or finding	Why	Resolution
 Stage 0	Component tokens resolve to semantic only; the Phase 2 seed's 13 direct-to-primitive/raw shortcuts were lifted into reusable semantic roles	Enforces strict 3-tier alias discipline without changing any existing var name or computed value	Additive-only `--sem-*` roles (+ `--prim-color-transparent`); flag for `locked-decisions.md` at Phase 3 gate close
+Phase 3 · Stage 2	OPEN displacement: `--primary` resolves to `#366bf1` (`prim.color.blue.400`) instead of Bootstrap `#007bff`	Carried from `token-extraction-raw/semantic/sem-color.json` (`$extensions.displacement-decisions.primary`)	Kept per confirmed decision; flagged OPEN for design sign-off
+Phase 3 · Stage 2	OPEN displacement: `--input` resolves to `#cccccc` (`prim.color.gray.200`) instead of Bootstrap `#ced4da`	Carried from `token-extraction-raw/semantic/sem-color.json` (`$extensions.displacement-decisions.input`)	Kept per confirmed decision; flagged OPEN for design sign-off
+Phase 3 · Stage 2	Parked primitives: `purple-500` (`#b538b2`, usage=7) and `purple-600` (`#7b1fa2`, usage=45) removed from `prim.color`	No semantic or component usage exists in `token-extraction-raw/` or `packages/ui-core`; Checkpoint 1 rule forbids leaving role-less primitives	Parked as OPEN; restore only when a concrete domain role (e.g. lineage category/badge) is assigned
+Phase 3 · Stage 2	Invented dark + density mode values: `prim.color.gray.950` (`#121212`), `prim.color.gray.750` (`#2c2c2c`), 33 dark-mode overrides, and 9 density-mode tokens	Extraction is light-only (`color.light`) with no dark or density modes; Stage 0 starter density tokens preserved across modes	Flagged in `$extensions.invented-for-mode` for human review at Checkpoint 2
 §6 — Gate artifact checklist (Stage 3 close)
 [ ] Token pipeline live in CI (Stage 2) — extract/build/validate + biting drift guard
 [ ] Seed replaced; output byte-equivalent to the Phase 2 hand-authored tokens

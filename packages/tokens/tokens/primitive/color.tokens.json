@@ -43,9 +43,17 @@
 					"$value": "#4f4f4f",
 					"$description": "Gray scale step 700 (usage-count: 46)"
 				},
+				"750": {
+					"$value": "#2c2c2c",
+					"$description": "INVENTED for dark mode — elevated surface / popover / muted / subtle / hover / default border (L=17.3%)"
+				},
 				"800": {
 					"$value": "#202020",
 					"$description": "Gray scale step 800 (usage-count: 88)"
+				},
+				"950": {
+					"$value": "#121212",
+					"$description": "INVENTED for dark mode — canvas background, avoiding pure #000 (L=7.1%)"
 				}
 			},
 			"blue": {
@@ -131,6 +139,10 @@
 				}
 			},
 			"red": {
+				"100": {
+					"$value": "#fae6e9",
+					"$description": "Red scale step 100 (usage-count: 2; retained per Checkpoint 1 for --destructive-subtle error-surface role)"
+				},
 				"200": {
 					"$value": "#f1b1b7",
 					"$description": "Red scale step 200 (usage-count: 4)"
@@ -146,16 +158,6 @@
 				"700": {
 					"$value": "#721c24",
 					"$description": "Red scale step 700 (usage-count: 5)"
-				}
-			},
-			"purple": {
-				"500": {
-					"$value": "#b538b2",
-					"$description": "Purple scale step 500 (usage-count: 7)"
-				},
-				"600": {
-					"$value": "#7b1fa2",
-					"$description": "Purple scale step 600 (usage-count: 45)"
 				}
 			},
 			"orange": {
