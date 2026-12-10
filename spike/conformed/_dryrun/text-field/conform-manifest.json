@@ -1,0 +1,163 @@
+{
+  "candidate": "_dryrun",
+  "component": "text-field",
+  "tier": 2,
+  "inputDir": "spike/raw/_dryrun",
+  "outputDir": "spike/conformed/_dryrun/text-field",
+  "inputFiles": [
+    "spike/raw/_dryrun/TextField.tsx"
+  ],
+  "rawStats": {
+    "fileCount": 1,
+    "rawHexLiterals": 11,
+    "rawColorFunctions": 0,
+    "rawDimensionLiterals": 9,
+    "rawTailwindPaletteClasses": 0,
+    "asChildOccurrences": 3,
+    "forbiddenImports": [
+      "spike/raw/_dryrun/TextField.tsx: @radix-ui/react-slot",
+      "spike/raw/_dryrun/TextField.tsx: @/lib/utils"
+    ],
+    "forwardRefCount": 0,
+    "rawHtmlFormElements": 1
+  },
+  "autoFixes": [
+    {
+      "rule": "empty-layer-enforced",
+      "detail": "Enforced Tier 2 four-layer layout with text-field.ports.ts ABSENT"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "text-[#202020] -> text-foreground"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "border-[#cccccc] -> border-input"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "bg-[#ffffff] -> bg-background"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "text-[#202020] -> text-foreground"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "placeholder:text-[#6c757d] -> placeholder:text-muted-foreground"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "focus-visible:ring-[#366bf1] -> focus-visible:ring-ring"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "border-[#dc3545] -> border-destructive"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "bg-[#fae6e9] -> bg-destructive-subtle"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "focus-visible:ring-[#dc3545] -> focus-visible:ring-destructive"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "text-[#6c757d] -> text-muted-foreground"
+    },
+    {
+      "rule": "token-hex-to-semantic",
+      "detail": "text-[#dc3545] -> text-destructive"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "gap-[6px] -> gap-1.5"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "h-[36px] -> h-9"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "px-[12px] -> px-3"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "py-[8px] -> py-2"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "rounded-[6px] -> rounded-md"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "text-[14px] -> text-sm"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "text-[14px] -> text-sm"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "text-[12px] -> text-xs"
+    },
+    {
+      "rule": "token-dimension-to-scale",
+      "detail": "text-[12px] -> text-xs"
+    },
+    {
+      "rule": "primitive-import-swap",
+      "detail": "Replaced @/lib/utils (cn) -> local cx helper in ./text-field.styles"
+    },
+    {
+      "rule": "primitive-import-swap",
+      "detail": "Removed @radix-ui/react-slot (Slot replaced by Base UI render/useRender)"
+    },
+    {
+      "rule": "utility-cn-to-cx",
+      "detail": "Rewrote cn(...) calls to cx(...)"
+    },
+    {
+      "rule": "strip-as-child",
+      "detail": "Replaced \"asChild?: boolean\" prop with Base UI \"render\" prop"
+    },
+    {
+      "rule": "strip-as-child",
+      "detail": "Replaced \"asChild = false\" destructuring with \"render\""
+    },
+    {
+      "rule": "strip-as-child",
+      "detail": "Replaced \"<Comp>\" Slot polymorphism with \"<BaseInput render={render}>\""
+    },
+    {
+      "rule": "primitive-swap-label",
+      "detail": "Swapped native <label> -> <BaseField.Label> (@base-ui/react/field)"
+    },
+    {
+      "rule": "primitive-wrap-field-root",
+      "detail": "Promoted outer field wrapper <div> -> <BaseField.Root> (@base-ui/react/field)"
+    },
+    {
+      "rule": "layer-split-styles",
+      "detail": "Moved TEXT_FIELD_WRAPPER_CLASSES to L4 (TextField styles)"
+    },
+    {
+      "rule": "layer-split-styles",
+      "detail": "Moved TEXT_FIELD_LABEL_CLASSES to L4 (TextField styles)"
+    },
+    {
+      "rule": "layer-split-styles",
+      "detail": "Moved TEXT_FIELD_INPUT_CLASSES to L4 (TextField styles)"
+    },
+    {
+      "rule": "layer-split-styles",
+      "detail": "Moved TEXT_FIELD_ERROR_INPUT_CLASSES to L4 (TextField styles)"
+    },
+    {
+      "rule": "four-layer-scaffold",
+      "detail": "Split flat TextField.tsx -> text-field.{behavior.ts,parts.tsx,styles.ts} + index.ts (@tier 2)"
+    }
+  ],
+  "manualTodo": []
+}
