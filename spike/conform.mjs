@@ -1282,9 +1282,16 @@ function main() {
 	const inputDir =
 		opts.inputDir ?? resolve(REPO_ROOT, "spike/raw", opts.candidate);
 
-	const rawPaths = collectSourceFiles(inputDir);
+	// Component scoping: if --input holds several component dirs, narrow to the one named.
+	const scopedInput =
+		opts.component &&
+		statSync(resolve(inputDir, opts.component), { throwIfNoEntry: false })?.isDirectory()
+			? resolve(inputDir, opts.component)
+			: inputDir;
+
+	const rawPaths = collectSourceFiles(scopedInput);
 	if (rawPaths.length === 0) {
-		console.error(`No source files found under ${relative(REPO_ROOT, inputDir)}`);
+		console.error(`No source files found under ${relative(REPO_ROOT, scopedInput)}`);
 		process.exit(1);
 	}
 
@@ -1294,6 +1301,21 @@ function main() {
 		name: basename(fullPath),
 		content: readFileSync(fullPath, "utf8"),
 	}));
+
+	// Fail fast if the input still spans more than one component directory.
+	const componentDirs = new Set(
+		files
+			.map((f) => relative(scopedInput, f.fullPath).split(/[/\\]/))
+			.filter((parts) => parts.length > 1)
+			.map((parts) => parts[0]),
+	);
+	if (componentDirs.size > 1) {
+		console.error(
+			`conform: --input spans multiple components (${[...componentDirs].join(", ")}). ` +
+				`Pass --component <kebab> or point --input at a single-component dir.`,
+		);
+		process.exit(1);
+	}
 
 	const primaryFile =
 		files.find(

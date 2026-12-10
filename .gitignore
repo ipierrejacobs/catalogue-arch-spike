@@ -13,3 +13,6 @@ __unconfig*
 todos.json
 test-results
 playwright-report
+spike/raw/
+spike/conformed/
+spike/reports/

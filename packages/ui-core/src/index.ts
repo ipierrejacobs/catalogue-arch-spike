@@ -38,5 +38,7 @@ export interface GraduatedComponentMeta<TTier extends ComponentTier = ComponentT
 }
 
 export * from "./button";
+export * from "./combobox";
 export * from "./datatable";
+export * from "./text-field";
 
